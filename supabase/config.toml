@@ -1,0 +1,6 @@
+project_id = "lsn-site"
+
+# Called by a Database Webhook, not by signed-in users: the function checks its own
+# x-webhook-secret header instead of a Supabase JWT.
+[functions.notify-proposal]
+verify_jwt = false
