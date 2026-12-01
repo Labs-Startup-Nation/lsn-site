@@ -43,11 +43,11 @@ test('hero follows the pointer and settles back', async ({ page }) => {
   const box = (await hero.boundingBox())!;
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
   await page.mouse.move(box.x + box.width - 24, box.y + box.height - 24, { steps: 5 });
-  await page.waitForTimeout(500);
-  expect(Number(await hero.getAttribute('data-glide-dx'))).toBeGreaterThan(0.02);
+  // Poll rather than wait a fixed time: CI's WebKit runs the glide more slowly.
+  const dx = async () => Number(await hero.getAttribute('data-glide-dx'));
+  await expect.poll(dx, { timeout: 3000 }).toBeGreaterThan(0.02);
   await page.mouse.move(box.x + box.width / 2, box.y + box.height + 300);
-  await page.waitForTimeout(1000);
-  expect(Math.abs(Number(await hero.getAttribute('data-glide-dx')))).toBeLessThan(0.005);
+  await expect.poll(async () => Math.abs(await dx()), { timeout: 3000 }).toBeLessThan(0.005);
   await expect(page.locator('.beam:not([data-interactive])').first()).not.toHaveAttribute('data-glide-dx');
 });
 
