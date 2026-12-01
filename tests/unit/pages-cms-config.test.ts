@@ -26,7 +26,8 @@ function unwrap(s: AnySchema): { schema: AnySchema; optional: boolean } {
     const t = s.def.type;
     if (t === 'optional') { optional = true; s = s.def.innerType; }
     else if (t === 'array') s = s.def.element;
-    else if (t === 'pipe') s = s.def.in;
+    // z.preprocess(fn, schema) is a pipe from a transform into the real schema.
+    else if (t === 'pipe') s = s.def.in.def.type === 'transform' ? s.def.out : s.def.in;
     else return { schema: s, optional };
   }
 }

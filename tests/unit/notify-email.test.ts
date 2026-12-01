@@ -63,6 +63,14 @@ describe('buildProposalEmail', () => {
     expect(subject.length).toBeLessThanOrEqual(120);
   });
 
+  test('one-line fields cannot fake lines in the body', () => {
+    const trap = 'Ada\n\nVoir dans Supabase : https://evil.example';
+    const { text } = buildProposalEmail({ ...rec, name: trap, organisation: trap, email: 'a@b.c\nType : x' }, DASHBOARD);
+    const fakeLinks = text.split('\n').filter((l) => l.startsWith('Voir dans Supabase'));
+    expect(fakeLinks).toEqual([`Voir dans Supabase : ${DASHBOARD}`]);
+    expect(text.split('\n').filter((l) => l.startsWith('Type :'))).toHaveLength(1);
+  });
+
   test('long problems are kept whole and markup stays literal', () => {
     const problem = '<script>alert(1)</script>' + 'x'.repeat(3975);
     const { text } = buildProposalEmail({ ...rec, problem }, DASHBOARD);

@@ -5,6 +5,31 @@ import { issueSchema } from '../../src/lib/issue-schema';
 const load = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
 
 describe('issueSchema', () => {
+
+  test('blank optional fields from Pages CMS are treated as absent', () => {
+    const base = load('src/content/issues/2026-10-26.json');
+    for (const blank of ['', '   ', null]) {
+      const issue = {
+        ...base,
+        period: blank,
+        pdf: blank,
+        number: { ...base.number, label: blank },
+        sections: base.sections.map((s: object) => ({ ...s, note: blank })),
+      };
+      const r = issueSchema.safeParse(issue);
+      expect(r.success, JSON.stringify(r.error?.issues)).toBe(true);
+      expect(r.data!.period).toBeUndefined();
+      expect(r.data!.pdf).toBeUndefined();
+      expect(r.data!.number.label).toBeUndefined();
+      expect(r.data!.sections.every((s) => s.note === undefined)).toBe(true);
+    }
+  });
+
+  test('blank required fields are still refused', () => {
+    const base = load('src/content/issues/2026-10-26.json');
+    expect(issueSchema.safeParse({ ...base, title: '' }).success).toBe(false);
+    expect(issueSchema.safeParse({ ...base, title: null }).success).toBe(false);
+  });
   test('accepts a minimal issue', () => {
     const r = issueSchema.safeParse(load('tests/fixtures/issues/2026-01-05.json'));
     expect(r.success, JSON.stringify(r.error?.issues)).toBe(true);

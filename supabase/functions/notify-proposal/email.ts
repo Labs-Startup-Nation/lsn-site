@@ -62,9 +62,10 @@ export function buildProposalEmail(
   const lines = [
     'Une nouvelle proposition de projet est arrivée depuis le site.',
     '',
-    `Nom : ${record.name}`,
-    `E-mail : ${record.email}`,
-    `Organisation : ${orDash(record.organisation)}`,
+    // One-line fields are flattened so visitor text cannot fake the lines below.
+    `Nom : ${oneLine(record.name)}`,
+    `E-mail : ${oneLine(record.email)}`,
+    `Organisation : ${orDash(record.organisation && oneLine(record.organisation))}`,
     `Type : ${kind}`,
     `Échéance : ${timing}`,
     `Reçue le : ${formatReceived(record.created_at)}`,

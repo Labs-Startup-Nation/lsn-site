@@ -19,7 +19,7 @@ L'e-mail part **après** l'enregistrement. Si Resend est en panne, la propositio
 | `RESEND_API_KEY` | Supabase, *Edge Functions → Secrets* (la clé se crée sur resend.com, *API Keys*) |
 | `WEBHOOK_SECRET` | Supabase, *Edge Functions → Secrets* **et** l'en-tête du webhook. Les deux valeurs doivent être identiques. |
 | `NOTIFY_TO` (facultatif) | Supabase, *Edge Functions → Secrets*, pour changer de destinataire (`labsstartupnation@gmail.com` par défaut) |
-| Webhook | Supabase, *Database → Webhooks* |
+| Webhook | Supabase, *Database → Webhooks* (délai d'attente réglé sur **5000 ms**, le maximum, sinon le premier appel peut expirer alors que l'e-mail part quand même) |
 
 Aucun de ces secrets n'est dans le dépôt.
 
@@ -51,4 +51,4 @@ Pour l'éviter, la tâche GitHub **Keep Supabase awake** (`.github/workflows/kee
 
 - Elle utilise les variables du dépôt `PUBLIC_SUPABASE_URL` et `PUBLIC_SUPABASE_ANON_KEY` (GitHub, *Settings → Secrets and variables → Actions → Variables*). La clé est publique : elle figure déjà dans le site.
 - **Si la tâche passe au rouge**, GitHub envoie un e-mail. Ouvrir alors le tableau de bord Supabase et cliquer sur **Restore project**.
-- GitHub suspend les tâches planifiées d'un dépôt qui reste 60 jours sans commit. Les publications de la Tech Watch suffisent à l'éviter. Sinon, la réactiver depuis l'onglet *Actions*.
+- GitHub suspend les tâches planifiées d'un dépôt qui reste 60 jours sans commit. Les publications de la Tech Watch suffisent à l'éviter, mais pas forcément pendant les vacances d'été. GitHub prévient par e-mail avant de suspendre la tâche : il suffit alors de la réactiver depuis l'onglet *Actions*.
