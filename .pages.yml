@@ -1,0 +1,224 @@
+# Pages CMS (https://app.pagescms.org): a web form that writes the Tech Watch files to this repo.
+# Every save is a commit on main; Vercel republishes in about two minutes. The build checks each
+# issue against src/lib/issue-schema.ts, and tests/unit/pages-cms-config.test.ts keeps this form in step with it.
+
+media:
+  - name: pdf
+    label: PDF des carrousels
+    input: public/pdf
+    output: /pdf
+    extensions: [pdf]
+    rename: safe
+
+settings:
+  content:
+    # Keep any key this form does not describe instead of deleting it.
+    merge: true
+
+content:
+  - name: issues
+    label: Veille tech
+    type: collection
+    path: src/content/issues
+    format: json
+    filename: '{fields.date}.json'
+    view:
+      fields: [date, week, title]
+      primary: title
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: Date du lundi de la semaine. Elle donne le nom du fichier et l'adresse de la page ; ne plus la changer après publication.
+        options:
+          format: yyyy-MM-dd
+      - name: week
+        label: Numéro de semaine
+        type: number
+        required: true
+        description: Semaine ISO, de 1 à 53 (ex. 44).
+        options:
+          min: 1
+          max: 53
+      - name: title
+        label: Titre
+        type: string
+        required: true
+        description: En anglais, comme tout le numéro.
+      - name: oneLine
+        label: Résumé en une phrase
+        type: text
+        required: true
+      - name: period
+        label: Période couverte
+        type: string
+        description: Facultatif. Ex. « News from 24 to 30 October 2026 · updated 31 October 2026 ».
+      - name: topStories
+        label: À la une (1 à 3)
+        type: object
+        list:
+          min: 1
+          max: 3
+        fields:
+          - { name: label, label: Rubrique, type: string, required: true }
+          - { name: title, label: Titre, type: string, required: true }
+          - { name: text, label: Texte, type: text, required: true }
+          - name: url
+            label: Lien
+            type: string
+            required: true
+            pattern: { regex: '^https://', message: 'Le lien doit commencer par https://' }
+      - name: sections
+        label: Rubriques
+        type: object
+        list: true
+        description: Les six rubriques sont préremplies ; ajoutez les articles dans chacune.
+        fields:
+          - name: id
+            label: Identifiant
+            type: select
+            required: true
+            options:
+              values: [market, jobs, ai-tools, dev-tools, paris, rules]
+          - { name: title, label: Titre affiché, type: string, required: true }
+          - name: accent
+            label: Couleur
+            type: select
+            required: true
+            options:
+              values: [ember, tangerine, sky, salmon]
+          - name: note
+            label: Note
+            type: text
+            description: Facultatif. Une remarque affichée sous le titre de la rubrique.
+          - name: articles
+            label: Articles
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Étiquette, type: string, required: true }
+              - { name: title, label: Titre, type: string, required: true }
+              - { name: text, label: Ce qui s'est passé, type: text, required: true }
+              - { name: why, label: Pourquoi c'est important, type: text, required: true }
+              - { name: figure, label: Chiffre clé, type: string, required: true, description: Ex. « 60,000 ». }
+              - { name: figureLabel, label: Légende du chiffre, type: string, required: true }
+              - name: url
+                label: Lien principal
+                type: string
+                required: true
+                pattern: { regex: '^https://', message: 'Le lien doit commencer par https://' }
+              - name: sources
+                label: Sources (au moins une)
+                type: object
+                list:
+                  min: 1
+                fields:
+                  - { name: name, label: Nom, type: string, required: true }
+                  - name: url
+                    label: Lien
+                    type: string
+                    required: true
+                    pattern: { regex: '^https://', message: 'Le lien doit commencer par https://' }
+        default:
+          - { id: market, title: Market & money, accent: ember, articles: [] }
+          - { id: jobs, title: Jobs & careers, accent: tangerine, articles: [] }
+          - { id: ai-tools, title: AI & tools to try, accent: sky, articles: [] }
+          - { id: dev-tools, title: Dev tools & stack, accent: ember, articles: [] }
+          - { id: paris, title: Paris & Île-de-France, accent: salmon, articles: [] }
+          - { id: rules, title: Rules & society, accent: tangerine, articles: [] }
+      - name: agenda
+        label: Agenda
+        type: object
+        list: true
+        fields:
+          - { name: date, label: Date (texte libre), type: string, required: true, description: Ex. « 4 November ». }
+          - { name: title, label: Titre, type: string, required: true }
+          - name: url
+            label: Lien
+            type: string
+            required: true
+            pattern: { regex: '^https://', message: 'Le lien doit commencer par https://' }
+          - { name: text, label: Texte, type: text, required: true }
+      - name: concept
+        label: Le concept de la semaine
+        type: object
+        required: true
+        fields:
+          - { name: name, label: Nom, type: string, required: true }
+          - { name: whatItIs, label: Ce que c'est, type: text, required: true }
+          - { name: thinkOfIt, label: Une image pour le comprendre, type: text, required: true }
+          - { name: seenThisWeek, label: Vu cette semaine, type: text, required: true }
+          - { name: inPractice, label: En pratique, type: text, required: true }
+      - name: number
+        label: Le chiffre de la semaine
+        type: object
+        required: true
+        fields:
+          - { name: value, label: Valeur, type: string, required: true }
+          - { name: text, label: Texte, type: text, required: true }
+          - { name: label, label: Unité ou précision, type: string, description: Facultatif. }
+          - name: source
+            label: Source
+            type: object
+            required: true
+            fields:
+              - { name: name, label: Nom, type: string, required: true }
+              - name: url
+                label: Lien
+                type: string
+                required: true
+                pattern: { regex: '^https://', message: 'Le lien doit commencer par https://' }
+      - name: terms
+        label: Lexique
+        type: object
+        list: true
+        fields:
+          - { name: term, label: Terme, type: string, required: true }
+          - { name: definition, label: Définition, type: text, required: true }
+      - name: pdf
+        label: PDF du carrousel
+        type: file
+        description: Facultatif. Nommer le fichier AAAA-MM-JJ.pdf, sans espace ni accent, avant de le déposer.
+        options:
+          media: pdf
+          extensions: [pdf]
+
+  - name: projects
+    label: Projets
+    type: collection
+    path: src/content/projects
+    format: json
+    filename: '{fields.date}-{fields.name}.json'
+    view:
+      fields: [date, name, kind]
+      primary: name
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: name, label: Nom du projet, type: string, required: true }
+      - name: kind
+        label: Type
+        type: select
+        required: true
+        options:
+          values: [hackathon, proposed, side]
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - { name: pitch, label: Présentation en une phrase, type: text, required: true }
+      - { name: team, label: Équipe, type: string, list: true }
+      - { name: tools, label: Outils, type: string, list: true }
+      - name: url
+        label: Lien
+        type: string
+        description: Facultatif.
+        pattern: { regex: '^https://', message: 'Le lien doit commencer par https://' }
