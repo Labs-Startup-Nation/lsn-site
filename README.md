@@ -22,7 +22,11 @@ npm run test:e2e   # tests des pages dans un navigateur (Playwright)
 
 ## Publier un numéro de la Tech Watch
 
-Voir [docs/publier-un-numero.md](docs/publier-un-numero.md).
+Depuis le formulaire de [Pages CMS](https://app.pagescms.org) : voir [docs/publier-un-numero.md](docs/publier-un-numero.md).
+
+## Propositions de projet
+
+Elles arrivent dans Supabase (table `proposals`) avec une alerte e-mail. Une tâche GitHub garde le projet éveillé. Voir [docs/alertes-propositions.md](docs/alertes-propositions.md).
 
 ## Avant la mise en ligne
 
