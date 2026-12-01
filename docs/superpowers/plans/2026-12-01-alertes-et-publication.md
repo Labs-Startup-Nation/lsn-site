@@ -19,7 +19,7 @@
 - La fonction est appelable publiquement (`verify_jwt = false`) : elle refuse tout appel sans l'en-tête `x-webhook-secret` égal à `WEBHOOK_SECRET`.
 - Pages CMS doit écrire exactement le format validé par `src/lib/issue-schema.ts` : `settings.content.merge: true`, nom de fichier = date `yyyy-MM-dd`, PDF stockés `public/pdf/` et référencés `/pdf/<fichier>.pdf`.
 - Les numéros restent en anglais ; l'interface de Pages CMS (libellés, descriptions) est en français.
-- Pas de nouveau service payant : Resend gratuit (3 000 e-mails/mois, 100/jour), Pages CMS hébergé gratuit, Vercel Hobby (déploiements gratuits, 100/jour).
+- Pas de nouveau service payant (GitHub Actions gratuit pour la tâche 0) : Resend gratuit (3 000 e-mails/mois, 100/jour), Pages CMS hébergé gratuit, Vercel Hobby (déploiements gratuits, 100/jour).
 
 ## Review Focus
 
@@ -28,6 +28,32 @@
 3. **Contenu de visiteur piégé** (retours à la ligne ou 500 caractères dans le nom, balises HTML, problème de 4 000 caractères) : sujet sur une ligne et ≤ 120 caractères, corps texte complet, balises laissées telles quelles et inoffensives. → tests de la tâche 1.
 4. **Pages CMS qui renomme le fichier** (slugification de la date) **ou supprime des clés** : le build échoue et le site garde la version précédente ; la config impose `merge: true` et `filename: '{fields.date}.json'`. → test de config (tâche 3) + essai réel « enregistrer S44 sans rien changer » (tâche 4).
 5. **Le schéma d'un numéro évolue plus tard sans que `.pages.yml` suive** : le test compare l'arbre des champs du CMS à celui de `issueSchema` et échoue au moindre écart. → tâche 3.
+
+---
+
+### Task 0: Garder le projet Supabase éveillé
+
+En plan gratuit, Supabase met le projet en pause après ~7 jours sans activité ; le formulaire échoue alors (constaté le 1er décembre 2026). Une tâche GitHub Actions planifiée appelle deux fois par semaine une fonction SQL inoffensive.
+
+**Files:**
+- Create: `supabase/migrations/002_keep_alive.sql`, `scripts/keep-alive.mjs`, `.github/workflows/keep-alive.yml`
+- Test: `tests/integration/keep-alive-sql.test.ts`, `tests/unit/keep-alive.test.ts`
+
+**Interfaces:**
+- Produces:
+  - SQL : `public.keep_alive() returns boolean` (`select true`, `stable`, `security invoker`, `set search_path = ''`), `revoke execute … from public`, `grant execute … to anon`. Ne lit aucune table.
+  - `pingSupabase(url: string, key: string, fetchFn = fetch): Promise<void>` dans `scripts/keep-alive.mjs` : `POST <url>/rest/v1/rpc/keep_alive` avec `apikey` et `Authorization: Bearer <key>`, corps `{}`, délai 20 s ; lève une `Error` dont le message cite le statut HTTP et rappelle « projet en pause ? Restore project dans le tableau de bord Supabase » si la réponse n'est pas 2xx ou ≠ `true`. Le message ne contient jamais la clé. Exécuté directement, le script lit `PUBLIC_SUPABASE_URL` et `PUBLIC_SUPABASE_ANON_KEY` et sort en code 1 sur erreur (ou si une variable manque).
+  - Workflow : `on: schedule: cron '17 6 * * 1,4'` (lundi et jeudi) + `workflow_dispatch` ; Node 24 ; `node scripts/keep-alive.mjs` avec `env` venant des variables de dépôt `vars.PUBLIC_SUPABASE_URL` / `vars.PUBLIC_SUPABASE_ANON_KEY` (clé publique, déjà visible dans le site). Un échec rend la tâche rouge et GitHub prévient par e-mail.
+
+- [ ] **Step 1: Écrire les tests qui échouent**
+  - `keep-alive-sql.test.ts` (PGlite, même prélude que `proposals-rls.test.ts`, migrations 001 puis 002) : `anon can call keep_alive` → `select public.keep_alive() as ok` donne `{ ok: true }` en rôle anon ; `anon still cannot read proposals` (lecture refusée ou vide).
+  - `keep-alive.test.ts` : `posts to the rpc endpoint with the key` (URL `https://abcd.supabase.co/rest/v1/rpc/keep_alive`, méthode POST, en-têtes `apikey` et `Authorization`) ; `throws with the status when the project is paused` (réponse 540 → message contenant `540` et `Restore`, sans la clé) ; `throws when the body is not true` ; `throws on network error` sans la clé dans le message.
+- [ ] **Step 2: Lancer** `npx vitest run tests/unit/keep-alive.test.ts tests/integration/keep-alive-sql.test.ts` → FAIL.
+- [ ] **Step 3: Implémenter** la migration, le script, le workflow.
+- [ ] **Step 4: Relancer** → PASS ; `npm test` → tout vert.
+- [ ] **Step 5: Commit** `feat: keep the Supabase project awake with a twice-weekly ping`
+
+Mise en service (tâche 4) : appliquer `002_keep_alive.sql` dans le *SQL Editor* Supabase, créer les deux variables de dépôt GitHub, lancer le workflow à la main (*Run workflow*) et vérifier qu'il est vert.
 
 ---
 
@@ -128,6 +154,7 @@
 
 Étapes à faire par l'utilisateur (comptes, secrets) — l'exécutant fournit les commandes exactes et vérifie chaque résultat :
 
+- [ ] **Step 0: Keep-alive** (tâche 0) : exécuter `supabase/migrations/002_keep_alive.sql` dans le *SQL Editor* ; `gh variable set PUBLIC_SUPABASE_URL` et `PUBLIC_SUPABASE_ANON_KEY` sur le dépôt ; *Actions → Keep Supabase awake → Run workflow* → vert.
 - [ ] **Step 1: Resend** : compte créé avec `labsstartupnation@gmail.com`, clé API « Sending access ». L'utilisateur garde la clé.
 - [ ] **Step 2: Secrets Supabase** (par l'utilisateur) : `RESEND_API_KEY`, `WEBHOOK_SECRET` (chaîne aléatoire générée par `openssl rand -hex 32`), depuis le tableau de bord (*Edge Functions → Secrets*) ou `npx supabase secrets set --project-ref <ref> NOM=valeur`.
 - [ ] **Step 3: Déployer la fonction** : `npx supabase login` (utilisateur), puis `npx supabase functions deploy notify-proposal --project-ref <ref>`. Vérifier : `curl -X POST <url-fonction>` sans en-tête → `401`.
@@ -142,4 +169,4 @@
 
 ## Ordre
 
-Tâches 1 → 2 → 3 en code (3 est indépendante de 1–2). La tâche 4 demande l'utilisateur (comptes Resend, Supabase CLI, Pages CMS) et se fait en dernier.
+Tâches 0 → 1 → 2 → 3 en code (0 et 3 sont indépendantes des autres). La tâche 4 demande l'utilisateur (comptes Resend, Supabase CLI, Pages CMS) et se fait en dernier.
