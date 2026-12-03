@@ -1,0 +1,384 @@
+{
+  "date": "2026-11-16",
+  "week": 47,
+  "title": "Anthropic starts trading on Nasdaq, Nvidia’s revenue doubles, new coding models from OpenAI and Microsoft",
+  "oneLine": "Anthropic listed on Nasdaq in an IPO raising about $93.5B, Nvidia reported $115.8B in quarterly revenue, OpenAI and Microsoft released new coding models, and critical flaws were fixed in nginx, Ruby and PHP.",
+  "period": "News from 16 to 22 November 2026 · updated 23 November 2026",
+  "topStories": [
+    {
+      "label": "Market",
+      "title": "Anthropic starts trading on Nasdaq.",
+      "text": "The maker of Claude sold its shares at $83, above its $70–78 range, for gross proceeds of about $93.5B; AP reports the stock opened at $111.50 on 19 November and closed at $97.17.",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "label": "Market",
+      "title": "Nvidia’s revenue doubles in a year.",
+      "text": "In its first results since Jensen Huang stepped down as CEO, Nvidia reported $115.8B in quarterly revenue on 17 November, up 103% on a year, and forecast about $130B for the next quarter.",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "label": "AI tools",
+      "title": "New coding models from OpenAI and Microsoft.",
+      "text": "On 17 November, OpenAI released GPT-6.2 Astra and Sol, and Microsoft unveiled MAI Code 2 and MAI Code 2 Flash; GitHub added all four to Copilot the same day.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · US · 19–20 November",
+          "title": "Anthropic debuts on Nasdaq at $83",
+          "text": "Anthropic priced its IPO (initial public offering, a company’s first sale of shares to the public) at $83 a share, above its $70–78 range, and 1.127 billion shares were sold, including extra shares the banks had an option to buy, for gross proceeds of about $93.5B. It also sold $26B of shares privately to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC Partners.",
+          "why": "AP calls it the biggest IPO on record, valuing Anthropic at $1.5 trillion at the IPO price; the stock opened at $111.50 and closed its first day at $97.17, up 17%.",
+          "figure": "$83",
+          "figureLabel": "IPO price per share",
+          "url": "https://www.anthropic.com/news/ipo-close",
+          "sources": [
+            {
+              "name": "Anthropic newsroom",
+              "url": "https://www.anthropic.com/news/ipo-close"
+            },
+            {
+              "name": "AP (via ITV News)",
+              "url": "https://www.itv.com/news/2026-11-19/anthropic-begins-trading-in-the-biggest-ipo-on-record"
+            }
+          ]
+        },
+        {
+          "label": "Market · US · 17 November",
+          "title": "Nvidia reports $115.8B in quarterly revenue",
+          "text": "Revenue for the quarter ended 25 October rose 20% on the previous quarter and 103% on a year, with $107.6B from data centres (the server farms that train and run AI models). Nvidia expects about $130B next quarter, give or take 3%, a period that includes one extra week.",
+          "why": "These were the first results under interim CEO Colette Kress, after Jensen Huang stepped down; data centres now bring in about 93% of Nvidia’s revenue.",
+          "figure": "$115.8B",
+          "figureLabel": "Quarterly revenue, up 103% in a year",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+          "sources": [
+            {
+              "name": "Nvidia Investor Relations",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+            }
+          ]
+        },
+        {
+          "label": "Market · France · 21 November",
+          "title": "French startups raise €525.8M in a week",
+          "text": "Maddyness counted 9 funding rounds, led by Genesis AI’s €455M Series A (a startup’s first large round after its seed), about 87% of the total. Genesis AI builds AI models and a humanoid robot, Eno; TechCrunch reports the $500M round was led by Khosla Ventures.",
+          "why": "The weekly total was about 4.5 times the previous week’s €118.2M, and five AI-focused startups took 94.3% of it.",
+          "figure": "€525.8M",
+          "figureLabel": "Raised by 9 French startups",
+          "url": "https://www.maddyness.com/2026/11/21/genesis-ai-propulse-les-levees-de-la-french-tech-a-526-millions-deuros-cette-semaine/",
+          "sources": [
+            {
+              "name": "Maddyness (MaddyMoney)",
+              "url": "https://www.maddyness.com/2026/11/21/genesis-ai-propulse-les-levees-de-la-french-tech-a-526-millions-deuros-cette-semaine/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/17/genesis-ai-raises-500-million-to-deploy-electric-glove-wearing-robots/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · France · 17 November",
+          "title": "Job offers slow in AI-exposed occupations",
+          "text": "Coface’s AI-LERT indicator compares France Travail job offers by occupation: in Q3 2026, each extra 10 points of exposure to AI went with 12.4% weaker growth in offers since ChatGPT, compared with less-exposed jobs in the same sector. Siècle Digital reports about 25,000 fewer offers than expected that quarter, with human resources hit hardest.",
+          "why": "The slowdown appears at every experience level, including −14% for people with under a year of experience, though the authors say it does not prove AI is the cause.",
+          "figure": "12.4%",
+          "figureLabel": "Weaker offer growth per 10 points of AI exposure",
+          "url": "https://www.coface.com/news-economy-and-insights/ai-and-employment-four-years-after-the-launch-of-chatgpt-job-vacancies-in-the-most-affected-sectors-are-falling",
+          "sources": [
+            {
+              "name": "Coface",
+              "url": "https://www.coface.com/news-economy-and-insights/ai-and-employment-four-years-after-the-launch-of-chatgpt-job-vacancies-in-the-most-affected-sectors-are-falling"
+            },
+            {
+              "name": "Siècle Digital",
+              "url": "https://siecledigital.fr/2026/11/17/25-000-offres-demploi-en-moins-en-france-une-etude-revele-les-premiers-degats-de-lia/"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · France · recent study",
+          "title": "One junior offer in five asks for AI",
+          "text": "JobTeaser analysed more than 400,000 internship, work-study (alternance) and first-job offers on its platform in France: 20.1% asked for AI skills in the first half of 2026, against 6.3% in 2022. The share reaches 64% in digital and IT offers, 45% in industry and 44% in consulting and audit.",
+          "why": "The share has more than tripled in four years; in fashion and luxury it is 3%, so demand for AI skills varies widely by sector.",
+          "figure": "20.1%",
+          "figureLabel": "Junior offers asking for AI skills, H1 2026",
+          "url": "https://www.lemondeinformatique.fr/it-direction/2026-11-05-1-poste-junior-sur-5-exige-desormais-des-competences-en-ia",
+          "sources": [
+            {
+              "name": "Le Monde Informatique (JobTeaser study, 5 November)",
+              "url": "https://www.lemondeinformatique.fr/it-direction/2026-11-05-1-poste-junior-sur-5-exige-desormais-des-competences-en-ia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "articles": [
+        {
+          "label": "AI tools · Global · 17 November",
+          "title": "OpenAI releases GPT-6.2 Astra and Sol",
+          "text": "Astra is OpenAI’s model for the hardest projects and Sol a cheaper one for everyday work; both are in ChatGPT and Codex for Plus, Pro, Enterprise and Edu users, with no mention of the Free or Go plans. Through the API, Astra costs $8 per million input tokens and $40 per million output tokens, and Sol $2 and $10.",
+          "why": "OpenAI reports Sol within half a point of Astra on FrontierCode 2.0, a coding test, at about one-fifth of the cost; GitHub Copilot and Lovable added both models this week.",
+          "figure": "$2 / $10",
+          "figureLabel": "Sol API price per million tokens, in / out",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+          "sources": [
+            {
+              "name": "OpenAI (announcement)",
+              "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+            },
+            {
+              "name": "GitHub Changelog",
+              "url": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available"
+            },
+            {
+              "name": "Lovable changelog",
+              "url": "https://docs.lovable.dev/changelog"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 17 November",
+          "title": "Microsoft launches its MAI Code 2 models",
+          "text": "Unveiled at Microsoft’s Ignite conference, MAI Code 2 targets multi-file coding and debugging, while MAI Code 2 Flash handles quick edits and explanations at lower cost. Both are in GitHub Copilot, and Flash is also on the Free and Student plans.",
+          "why": "Microsoft says MAI Code 2 reaches 98% of GPT-6.1 Sol’s score at 40% of its cost on its tests, using a 50% launch discount; the older MAI-Code-1.1-Flash leaves Copilot on 18 December.",
+          "figure": "98%",
+          "figureLabel": "Of GPT-6.1 Sol’s score, per Microsoft",
+          "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+          "sources": [
+            {
+              "name": "Microsoft AI",
+              "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
+            },
+            {
+              "name": "GitHub Changelog",
+              "url": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot"
+            },
+            {
+              "name": "GitHub Changelog (deprecation)",
+              "url": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december"
+            }
+          ]
+        }
+      ],
+      "note": "No price changes this week for Cursor, Replit or v0. Lovable now charges credits for new Google Maps connections it manages (existing ones stay free until 15 December), and Replit launched Missions, where agents work toward a goal within a budget and approval limits you set."
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global · 18–19 November",
+          "title": "Critical flaws fixed in nginx, Ruby and PHP",
+          "text": "nginx, the web server software behind a large share of websites, fixed five memory bugs rated critical by F5, its owner, in versions 1.30.7 and 1.31.9. On 19 November, Ruby and PHP also shipped fixes for critical flaws that could let an attacker run code on a server; Cloudflare says default Rails and Sinatra apps are exposed before any login.",
+          "why": "Servers stay exposed until the fixed versions are installed, and older Ruby and PHP versions no longer maintained get no fix; nginx went from two advisories in 2025 to 36 this year.",
+          "figure": "98.9%",
+          "figureLabel": "Of version-reporting nginx hosts in the affected range",
+          "url": "https://blog.cloudflare.com/nginx2root/",
+          "sources": [
+            {
+              "name": "Cloudflare Blog (nginx)",
+              "url": "https://blog.cloudflare.com/nginx2root/"
+            },
+            {
+              "name": "nginx security advisories",
+              "url": "https://nginx.org/en/security_advisories.html"
+            },
+            {
+              "name": "Cloudflare Blog (Ruby)",
+              "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/"
+            },
+            {
+              "name": "Cloudflare Blog (PHP)",
+              "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 17 November",
+          "title": "GitHub Copilot can now drive your browser",
+          "text": "In public preview, Copilot can control a Chrome-based browser to fill in forms, pull information from pages, debug web apps and run browser tests, from the Copilot app, Copilot CLI, VS Code or JetBrains. It needs the GitHub Copilot extension for Chrome and is switched on in each tool’s settings.",
+          "why": "A coding agent can open the web app it is working on and click through it to test it, not only edit its code.",
+          "figure": "Preview",
+          "figureLabel": "Turned on in each tool’s settings",
+          "url": "https://github.blog/changelog/2026-11-17-let-github-copilot-interact-with-your-browser",
+          "sources": [
+            {
+              "name": "GitHub Changelog (browser use)",
+              "url": "https://github.blog/changelog/2026-11-17-let-github-copilot-interact-with-your-browser"
+            },
+            {
+              "name": "GitHub Changelog (Copilot app)",
+              "url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 18 November",
+          "title": "Copilot connects to Supabase, Wix and Webflow",
+          "text": "GitHub added eight connectors to Copilot (Box, Buildkite, Calendly, ClickUp, Mixpanel, Supabase, Webflow and Wix), joining more than 25 such as Slack, Figma and Sentry. They are in public preview on all Copilot plans; on Business and Enterprise, an admin must enable them first.",
+          "why": "Connectors let Copilot read and act in these services, so it can, for example, work with a project’s Supabase database instead of only the code.",
+          "figure": "8",
+          "figureLabel": "New Copilot connectors",
+          "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris · Île-de-France · 16 November",
+          "title": "Student startup DeeeMines wins regional prize",
+          "text": "The Région Île-de-France profiled DeeeMines, winner of a Prix Pépite and a Prix de la Région at the 13th edition of the student entrepreneurship prize, which rewarded 39 projects led by students and recent graduates. Incubated at PC’Up (ESPCI Paris), DeeeMines is developing a process to recover antimony, a critical metal, from some plastics.",
+          "why": "All 39 winners receive €2,000 in expert support vouchers and the 8 Région prize winners €2,500 each; the prize is open to projects backed by Île-de-France’s Pépite student hubs.",
+          "figure": "39",
+          "figureLabel": "Student-led projects rewarded",
+          "url": "https://www.iledefrance.fr/toutes-les-actualites/prix-pepite-ile-de-france-2026-deeemines-transforme-les-dechets-plastiques-en-ressources-strategiques",
+          "sources": [
+            {
+              "name": "Région Île-de-France (DeeeMines)",
+              "url": "https://www.iledefrance.fr/toutes-les-actualites/prix-pepite-ile-de-france-2026-deeemines-transforme-les-dechets-plastiques-en-ressources-strategiques"
+            },
+            {
+              "name": "Région Île-de-France (winners)",
+              "url": "https://www.iledefrance.fr/toutes-les-actualites/prix-pepite-ile-de-france-2026-39-jeunes-pousses-etudiantes-recompensees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · France · 17 November",
+          "title": "Quad9 leaves France on 24 November",
+          "text": "Quad9, a Swiss non-profit that runs a free public DNS resolver, will stop serving users in France after a French court, in a case brought by beIN, ordered it to block certain domains under daily penalties; it is appealing. On 17 November, Cloudflare warned that users and devices set to Quad9 in France may simply lose access without explanation.",
+          "why": "Anti-piracy blocking orders now reach public DNS services, not only internet providers: Cisco’s OpenDNS already left France, and Cloudflare says a Belgian order targets Cloudflare, Google and Cisco.",
+          "figure": "24 Nov",
+          "figureLabel": "Quad9 stops serving users in France",
+          "url": "https://quad9.net/news/blog/au-revoir-france/",
+          "sources": [
+            {
+              "name": "Quad9",
+              "url": "https://quad9.net/news/blog/au-revoir-france/"
+            },
+            {
+              "name": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "24 Nov.",
+      "title": "Quad9 leaves France",
+      "url": "https://quad9.net/news/blog/au-revoir-france/",
+      "text": "Users of its free DNS service in France must switch resolver."
+    },
+    {
+      "date": "3–4 Dec.",
+      "title": "Adopt AI, Grand Palais",
+      "url": "https://adoptai.artefact.com/",
+      "text": "AI summit in Paris, with hackathons on the programme."
+    },
+    {
+      "date": "14 Dec.",
+      "title": "GitHub Copilot model removals",
+      "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "text": "Six older models, including Claude Fable 5 and Gemini 4 Argon, leave Copilot."
+    },
+    {
+      "date": "15 Dec.",
+      "title": "Lovable Google Maps connections",
+      "url": "https://docs.lovable.dev/changelog",
+      "text": "End of the free period for existing connections managed by Lovable."
+    },
+    {
+      "date": "16 Dec.",
+      "title": "Paris incubator label 2027–2030",
+      "url": "https://www.paris.fr/pages/appel-a-candidatures-incubateurs-de-la-ville-de-paris-2027-2030-37195",
+      "text": "Application deadline for incubators and accelerators."
+    },
+    {
+      "date": "18 Dec.",
+      "title": "MAI-Code-1.1-Flash leaves Copilot",
+      "url": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december",
+      "text": "Replaced by the latest MAI Code Flash model."
+    }
+  ],
+  "concept": {
+    "name": "DNS",
+    "whatItIs": "The Domain Name System, the internet’s directory: it turns a name like example.com into the numeric IP address of the server that hosts it. A resolver is the service that runs this lookup for your device, usually your internet provider’s or a public one.",
+    "thinkOfIt": "Your phone’s contacts list: you tap a name, and the phone dials the number stored behind it.",
+    "seenThisWeek": "Quad9, a free public DNS resolver, stops serving France on 24 November after a court ordered it to block certain domains; Cloudflare says a Belgian order asks Cloudflare, Google and Cisco to block through their resolvers too.",
+    "inPractice": "When you connect a custom domain to an app on a host such as Vercel or Netlify, you add DNS records (for example an A or CNAME record) at the company where you bought the domain; changes can take a while to spread across resolvers."
+  },
+  "number": {
+    "value": "103%",
+    "label": "Nvidia · 17 November",
+    "text": "Growth in Nvidia’s quarterly revenue in one year, to $115.8B for the quarter ended 25 October; $107.6B of it came from data centres.",
+    "source": {
+      "name": "Nvidia Investor Relations",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    }
+  },
+  "terms": [
+    {
+      "term": "Pull request",
+      "definition": "A proposed set of code changes that teammates, or an AI reviewer, check and discuss before it is merged into the main project."
+    },
+    {
+      "term": "CVE",
+      "definition": "A unique ID, such as CVE-2026-123007, given to a publicly known security flaw so everyone refers to the same bug."
+    },
+    {
+      "term": "Patch",
+      "definition": "An update that fixes a bug or security flaw. “Patching” a server means installing that update."
+    },
+    {
+      "term": "Public preview",
+      "definition": "An early version of a feature that anyone can try but that may still change. “GA” (generally available) means stable and fully supported."
+    },
+    {
+      "term": "Token",
+      "definition": "A small chunk of text, often part of a word, that AI models read and write. API prices are counted per million tokens."
+    },
+    {
+      "term": "Web server",
+      "definition": "Software such as nginx that receives requests from browsers and sends back pages, files or app responses."
+    }
+  ]
+}
