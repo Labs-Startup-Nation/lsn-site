@@ -1,0 +1,383 @@
+{
+  "date": "2026-11-23",
+  "week": 48,
+  "title": "Nvidia brings back Jensen Huang, SAP reportedly plans 10,000 job cuts, Claude Ship lets AI approve code",
+  "oneLine": "Nvidia brought back Jensen Huang as CEO, SAP was reported to be preparing at least 10,000 job cuts, Anthropic launched AI agents that review and approve code, and Brussels proposed a Quantum Act.",
+  "period": "News from 23 to 29 November 2026 · updated 30 November 2026",
+  "topStories": [
+    {
+      "label": "Market",
+      "title": "Nvidia brings back Jensen Huang as CEO.",
+      "text": "On 23 November, six days after its chair said there was no intention to reinstate him, Nvidia’s board unanimously restored its co-founder as CEO; Bloomberg reported the shares rose as much as 37% during the day.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+      "label": "Jobs",
+      "title": "SAP reportedly plans at least 10,000 job cuts.",
+      "text": "Bloomberg reported on 26 November, citing people familiar with the matter, that the German software maker is preparing cuts affecting about 9% of its staff as it refocuses on AI; SAP did not confirm.",
+      "url": "https://thenextweb.com/news/sap-job-cuts-10000-ai-restructuring-bloomberg"
+    },
+    {
+      "label": "AI tools",
+      "title": "Claude Ship lets AI review and approve code.",
+      "text": "Launched in beta on 23 November for Claude Team and Enterprise plans, it combines agents that review pull requests, fix failing checks and approve routine changes allowed by a team’s written policy.",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · US · 23 November",
+          "title": "Nvidia reinstates Jensen Huang as CEO",
+          "text": "Nvidia’s board unanimously reinstated its co-founder as president, CEO and board member, eleven days after he stepped down and six days after its chair said the board did not intend to bring him back (AP). The board says it consulted senior US government officials, created a national security and export control committee of independent directors and will hire a chief compliance officer; Colette Kress, interim CEO since 12 November, stays CFO.",
+          "why": "Bloomberg reported the shares rose as much as 37% during the day, adding more than $1 trillion in market value, the largest one-day gain by any stock it has recorded; an investigation by independent directors into his resignation continues.",
+          "figure": "+37%",
+          "figureLabel": "Intraday peak, 23 November (Bloomberg)",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "sources": [
+            {
+              "name": "Nvidia newsroom",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+            },
+            {
+              "name": "Nvidia 8-K (SEC filing)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nvda-20261122.htm"
+            },
+            {
+              "name": "AP (via OPB)",
+              "url": "https://www.opb.org/article/2026/11/17/nvidia-rejects-jensen-huang-s-offer-to-return-as-ceo-despite-pressure-from-silicon-valley/"
+            },
+            {
+              "name": "Bloomberg (via Irish Examiner)",
+              "url": "https://www.irishexaminer.com/business/companies/arid-41941533.html"
+            }
+          ]
+        },
+        {
+          "label": "Market · US · 23 November",
+          "title": "Amazon buys Decart’s AI optimisation technology",
+          "text": "Amazon is acquiring the Decart Optimization Stack, software that helps AI models run efficiently on Nvidia, Amazon and Google chips, along with the Israeli startup’s founding team, researchers and engineers. TechCrunch reports the price as $7.5B, a figure from Bloomberg.",
+          "why": "Amazon is preparing to sell its own Trainium AI chips to customers, and TechCrunch notes Decart’s software could make it easier to run AI workloads on them instead of on Nvidia’s chips, the market’s reference so far.",
+          "figure": "$7.5B",
+          "figureLabel": "Reported price (Bloomberg)",
+          "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
+            }
+          ]
+        },
+        {
+          "label": "Market · France · 27 November",
+          "title": "French startups raise €26.65M this week",
+          "text": "Maddyness counted 7 funding rounds for €26.65M, an average of €3.81M each, led by Korben (€10.2M), whose software lets service robots from different makers work together, and medtech Stimuli Technology (€7M). Four of the seven startups use AI.",
+          "why": "The total is about 5% of the previous week’s €526M; Korben’s seed round (a startup’s first significant funding) values it at €36.2M, and it plans 70 hires.",
+          "figure": "€26.65M",
+          "figureLabel": "Raised by 7 French startups",
+          "url": "https://www.maddyness.com/2026/11/27/les-startups-francaises-ont-leve-2665-millions-deuros-cette-semaine/",
+          "sources": [
+            {
+              "name": "Maddyness (MaddyMoney)",
+              "url": "https://www.maddyness.com/2026/11/27/les-startups-francaises-ont-leve-2665-millions-deuros-cette-semaine/"
+            },
+            {
+              "name": "Maddyness (Korben)",
+              "url": "https://www.maddyness.com/2026/11/26/korben-leve-10-millions-deuros-pour-devenir-le-cerveau-europeen-de-la-robotique/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · Germany · 26 November",
+          "title": "SAP reportedly preparing 10,000 job cuts",
+          "text": "Bloomberg, citing people familiar with the matter, reported that SAP is preparing to cut at least 10,000 jobs, about 9% of its more than 110,000 employees, as it refocuses its business software on AI; departments were asked to find cuts mainly in product, engineering and sales. SAP did not confirm, saying it “continuously reviews its organization”.",
+          "why": "The final number is not set and could change after talks with employee representatives; SAP’s previous restructuring, in 2024, removed about 10,000 positions.",
+          "figure": "9%",
+          "figureLabel": "Share of staff affected (reported by Bloomberg)",
+          "url": "https://thenextweb.com/news/sap-job-cuts-10000-ai-restructuring-bloomberg",
+          "sources": [
+            {
+              "name": "The Next Web (citing Bloomberg)",
+              "url": "https://thenextweb.com/news/sap-job-cuts-10000-ai-restructuring-bloomberg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "note": "No plan price changes this week at Lovable, Replit, Cursor or v0. Lovable’s security checks no longer use credits, and Claude Haiku 4.5 retires there on 2 December (requests move to Haiku 5.5); Replit’s Agent can now browse websites during a task, and Core plan support now starts with AI troubleshooting.",
+      "articles": [
+        {
+          "label": "AI tools · Global · 23 November",
+          "title": "Claude Ship lets AI review and approve code",
+          "text": "Anthropic’s new beta combines three agents: Code Review posts findings on pull requests, PR Steward fixes failing checks and merge conflicts but cannot approve, and Claude Approvals approves routine changes allowed by a policy file in the repository. It is for Claude Team and Enterprise plans on GitHub, billed by tokens used, and a /ship command in Claude Code pushes a change, opens the pull request and handles feedback.",
+          "why": "TechCrunch notes that reviewing code has become a bottleneck as coding agents write more of it; Anthropic says merged pull requests on its Claude Code team more than doubled from June to September.",
+          "figure": "$10,000",
+          "figureLabel": "Minimum credits for eligible Enterprise orgs",
+          "url": "https://claude.com/resources/articles/introducing-claude-ship",
+          "sources": [
+            {
+              "name": "Anthropic (announcement)",
+              "url": "https://claude.com/resources/articles/introducing-claude-ship"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 23 November",
+          "title": "Google AI Mode can now read Drive and Wallet",
+          "text": "AI Mode in Google Search, which could already draw on Gmail, Calendar and Photos, can now connect to Google Drive and Google Wallet, and share context with the Gemini app so you don’t start over when switching. Connecting apps is optional and can be turned off at any time, and Wallet access is read-only.",
+          "why": "Assistants are being linked to more personal data; Google says a coming “Personalization” icon under each answer will show which context AI Mode used.",
+          "figure": "5",
+          "figureLabel": "Google apps AI Mode can connect to",
+          "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global · 23 November",
+          "title": "GitHub adds issue statuses and repository boards",
+          "text": "Issues (the tickets that track a project’s bugs and tasks) can now have seven statuses, from Backlog and Todo to In progress, In review and Done, instead of only open or closed, and saved views can show them as a board where cards are dragged between columns. Statuses update automatically: assigning an agent moves an issue to In progress, and linking an open pull request moves it to In review.",
+          "why": "Teams can follow work on a board inside the repository itself, and agents can read and set statuses through GitHub’s API and MCP server; both features are in public preview.",
+          "figure": "7",
+          "figureLabel": "Issue statuses, in public preview",
+          "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 25 November",
+          "title": "Vercel bills Pro builds by the minute",
+          "text": "Existing Vercel Pro teams no longer get an included Standard build slot: Standard builds, the step that turns code into a site ready to deploy, now cost $0.014 per build minute across all of a team’s projects, like Vercel’s other build machines. The Pro plan’s monthly usage credit can be used against these costs.",
+          "why": "The bill now rises with how often and how long a team builds, so frequent deployments show up in costs; build minutes are listed on the team’s Usage page.",
+          "figure": "$0.014",
+          "figureLabel": "Per Standard build minute",
+          "url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
+          "sources": [
+            {
+              "name": "Vercel Changelog",
+              "url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 25 November",
+          "title": "Cloudflare makes websites searchable by AI agents",
+          "text": "With one setting, Search for Agents indexes a site’s pages and opens a search address on its own domain, /.well-known/search, that AI agents can query in plain language. It returns the matching page content rather than a written answer, so the agent’s own model writes the reply, and access still follows the site’s bot and firewall settings.",
+          "why": "It is available to all Cloudflare customers, including the Free plan within usage limits; beyond included amounts, usage is billed under Cloudflare’s AI Search pricing.",
+          "figure": "Free",
+          "figureLabel": "Plan included, within limits",
+          "url": "https://blog.cloudflare.com/search-for-agents/",
+          "sources": [
+            {
+              "name": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/search-for-agents/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 23 November",
+          "title": "OpenAI and Cisco open-source Shirudo",
+          "text": "Shirudo runs on Linux servers and loads small signed programs, called shields, that block a vulnerable piece of code while the service keeps running, until a permanent patch is installed. In a test, a shield written with OpenAI’s Codex blocked an attack on a live Elasticsearch service; the code is free under a BSD licence.",
+          "why": "Fixing a flaw usually means waiting for an update and restarting a service; Shirudo lets security teams, who decide what gets deployed, protect systems in the meantime without a restart.",
+          "figure": "15 Dec",
+          "figureLabel": "Technical webinar",
+          "url": "https://openai.com/index/introducing-shirudo/",
+          "sources": [
+            {
+              "name": "OpenAI (announcement)",
+              "url": "https://openai.com/index/introducing-shirudo/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris · 10th arrondissement · 24 November",
+          "title": "Paris startups brand their district NoBo",
+          "text": "Startups, studios, cafés and gyms north of Bonne-Nouvelle, in Paris’s 10th arrondissement, have united under the name NoBo, centred on rue Martel, home to startup studio Hexa, and near Qonto’s new headquarters for 1,600 employees. Its website shows 35 startups, including Hexa, Qonto and Albert School, and 9 places to eat, train or cowork.",
+          "why": "The district covers about 23 hectares, crossable on foot in under ten minutes, and presents itself as a natural extension of the Silicon Sentier.",
+          "figure": "23 ha",
+          "figureLabel": "Area of the NoBo district",
+          "url": "https://www.maddyness.com/2026/11/24/nobo-le-nouveau-coeur-battant-de-la-french-tech-a-paris-avec-hexa-et-qonto/",
+          "sources": [
+            {
+              "name": "Maddyness",
+              "url": "https://www.maddyness.com/2026/11/24/nobo-le-nouveau-coeur-battant-de-la-french-tech-a-paris-avec-hexa-et-qonto/"
+            },
+            {
+              "name": "NoBo (official site)",
+              "url": "https://nobo.paris/"
+            }
+          ]
+        },
+        {
+          "label": "Paris · France · 27 November",
+          "title": "French Tech Nova picks its first 36 startups",
+          "text": "The state’s Mission French Tech launched French Tech Nova, a six-month programme for growing startups led by under-represented founders, such as women or people from priority neighbourhoods, rural areas or with disabilities. The first cohort of 36 is half women, with 18 based in Île-de-France, and made €10M in combined revenue in 2025.",
+          "why": "There is no direct funding: support runs from December 2026 to May 2027, with workshops and mentoring by founders from the Next40/120, the government’s list of leading French tech scale-ups.",
+          "figure": "36",
+          "figureLabel": "Startups in the first cohort",
+          "url": "https://lafrenchtech.gouv.fr/en/programme/french-tech-nova/",
+          "sources": [
+            {
+              "name": "La French Tech (Mission French Tech)",
+              "url": "https://lafrenchtech.gouv.fr/en/programme/french-tech-nova/"
+            },
+            {
+              "name": "Maddyness",
+              "url": "https://www.maddyness.com/2026/11/27/avec-french-tech-nova-letat-sattaque-au-plafond-de-verre-des-startups/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · EU · 25 November",
+          "title": "Brussels proposes a Quantum Act and tech fund",
+          "text": "The European Commission’s proposed Quantum Act aims to make Europe a world leader in quantum technologies (based on quantum physics, such as quantum computers) by 2030, by coordinating research, financing scale-ups and fast-tracking post-quantum cryptography, encryption built to resist future quantum computers. It also lays the groundwork for a Sovereign Tech Equity Fund, which Maddyness, citing AFP, reports at €50B of public and private money for critical technologies.",
+          "why": "The proposals must be approved by the 27 member states and the European Parliament before they apply; according to AFP, Brussels also wants to reserve some public contracts for European companies or those from partner countries.",
+          "figure": "€50B",
+          "figureLabel": "Reported fund size (AFP)",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+          "sources": [
+            {
+              "name": "European Commission",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial"
+            },
+            {
+              "name": "European Commission (proposal)",
+              "url": "https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act?final"
+            },
+            {
+              "name": "Maddyness (with AFP)",
+              "url": "https://www.maddyness.com/2026/11/25/lunion-europeenne-veut-creer-un-fonds-souverain-de-50-milliards-deuros-pour-ses-technologies-de-pointe/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "2 Dec.",
+      "title": "AI Act: nudifier ban and labelling",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban",
+      "text": "Deadline for the “nudifier” app ban and for machine-readable labels on content from older generative AI."
+    },
+    {
+      "date": "2–4 Dec.",
+      "title": "Adopt AI student hackathon, Grand Palais",
+      "url": "https://www.numerique.gouv.fr/agenda/hackathon-desinformation-souverainete-democratique-adopt-ai-2026/",
+      "text": "On disinformation and democratic sovereignty, for students of French schools and universities."
+    },
+    {
+      "date": "3 Dec.",
+      "title": "CNIL feedback on email tracking pixels",
+      "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
+      "text": "Last day for companies to share field feedback on its recommendation."
+    },
+    {
+      "date": "14 Dec.",
+      "title": "GitHub Copilot model removals",
+      "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "text": "Six older models, including Claude Fable 5 and Gemini 4 Argon, leave Copilot."
+    },
+    {
+      "date": "15 Dec.",
+      "title": "Shirudo technical webinar",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "text": "OpenAI and Cisco present their open-source runtime security tool."
+    },
+    {
+      "date": "30 Dec.",
+      "title": "Copilot code review billing change",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "text": "Where no choice is saved, reviews by licensed members are billed to the organisation."
+    }
+  ],
+  "concept": {
+    "name": "CI/CD",
+    "whatItIs": "Continuous integration and continuous delivery (or deployment): automated steps that run every time code changes. CI builds the project and runs its tests on each change; CD then ships the changes that pass to a test or live environment.",
+    "thinkOfIt": "A quality line in a factory: every new part is checked automatically before it joins the product, and approved parts go straight onto the delivery truck.",
+    "seenThisWeek": "Anthropic’s PR Steward, part of Claude Ship, fixes failing CI checks on pull requests, and Vercel now bills Standard builds, a step of every deployment, by the minute for existing Pro teams.",
+    "inPractice": "On GitHub, CI usually runs as GitHub Actions workflows, and their green tick or red cross appears on each pull request; on hosts such as Vercel or Netlify, each push to a branch triggers a build and a preview deployment, and a merge to the main branch updates the live site."
+  },
+  "number": {
+    "value": ">40%",
+    "label": "Anthropic · 23 November",
+    "text": "Drop in the share of reverted pull requests (changes that had to be undone) on Anthropic’s Claude Code team from June to September. Merged pull requests more than doubled over the same period.",
+    "source": {
+      "name": "Anthropic",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship"
+    }
+  },
+  "terms": [
+    {
+      "term": "Repository",
+      "definition": "A project’s folder of code together with the full history of its changes, usually hosted on GitHub. Often shortened to “repo”."
+    },
+    {
+      "term": "Issue",
+      "definition": "A ticket in a repository that tracks a bug, a task or an idea. GitHub issues can now carry statuses such as In progress or Done."
+    },
+    {
+      "term": "Merge",
+      "definition": "Adding the changes from a pull request into the main code. Branch rules can require a review or passing tests first."
+    },
+    {
+      "term": "Build",
+      "definition": "The automated step that turns source code into files ready to run or serve, such as a website. Hosts often bill it by the minute."
+    },
+    {
+      "term": "AI agent",
+      "definition": "An AI system that carries out multi-step tasks on its own, such as editing code, running tests or browsing a site, within limits set by people."
+    },
+    {
+      "term": "Market capitalisation",
+      "definition": "A listed company’s total stock market value: its share price multiplied by its number of shares."
+    }
+  ]
+}
