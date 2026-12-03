@@ -1,12 +1,16 @@
 import { test, expect } from '@playwright/test';
+import { latestIssue } from './paths';
+import { formatIssueDate } from '../../src/lib/issue-utils';
+
+const latest = latestIssue();
 
 test.describe('Tech Watch index', () => {
   test('latest issue and archive (EN)', async ({ page }) => {
     await page.goto('/en/tech-watch');
-    const latest = page.locator('#latest');
-    await expect(latest).toContainText('week of 26 October 2026');
-    await expect(latest).toContainText('GitHub rebuilt Copilot around AI agents');
-    await expect(latest.getByRole('link', { name: 'Read the full issue' })).toHaveAttribute('href', '/en/tech-watch/2026-10-26');
+    const block = page.locator('#latest');
+    await expect(block).toContainText(`week of ${formatIssueDate(latest.date, 'long')}`);
+    await expect(block).toContainText(latest.oneLine);
+    await expect(block.getByRole('link', { name: 'Read the full issue' })).toHaveAttribute('href', `/en/tech-watch/${latest.date}`);
     const rows = page.locator('#archive li a');
     const hrefs = await rows.evaluateAll((as) => as.map((a) => a.getAttribute('href')));
     expect(hrefs.indexOf('/en/tech-watch/2026-10-26')).toBeLessThan(hrefs.indexOf('/en/tech-watch/2026-01-05'));
@@ -14,8 +18,8 @@ test.describe('Tech Watch index', () => {
   });
   test('French index uses French dates and links', async ({ page }) => {
     await page.goto('/fr/tech-watch');
-    await expect(page.locator('#latest')).toContainText('26 octobre 2026');
-    await expect(page.locator('#archive li a').first()).toHaveAttribute('href', '/fr/tech-watch/2026-10-26');
+    await expect(page.locator('#latest')).toContainText(formatIssueDate(latest.date, 'long', 'fr'));
+    await expect(page.locator('#archive li a').first()).toHaveAttribute('href', `/fr/tech-watch/${latest.date}`);
   });
 });
 
