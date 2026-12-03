@@ -1,0 +1,366 @@
+{
+  "date": "2026-11-09",
+  "week": 46,
+  "title": "Nvidia’s CEO steps down, Anthropic launches its IPO roadshow, two new top-tier AI models in two days",
+  "oneLine": "Nvidia’s CEO stepped down, Anthropic set the terms of an IPO worth up to $64.4B, Anthropic and Google released new top-tier AI models, and Brussels proposed a ban on dark patterns.",
+  "period": "News from 9 to 15 November 2026 · updated 16 November 2026",
+  "topStories": [
+    {
+      "label": "Market",
+      "title": "Nvidia’s CEO Jensen Huang steps down.",
+      "text": "On 12 November, Nvidia said its co-founder had left his roles as president, CEO and board member with immediate effect, without giving a reason; CFO Colette Kress is interim CEO.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+    },
+    {
+      "label": "Market",
+      "title": "Anthropic launches its IPO roadshow.",
+      "text": "On 10 November, the maker of Claude offered 825 million shares at $70 to $78 each; The Next Web, citing Reuters, reports a raise of up to $64.4B and a first trading day on 19 November.",
+      "url": "https://www.anthropic.com/news/roadshow-launch"
+    },
+    {
+      "label": "AI tools",
+      "title": "Two new top-tier AI models in two days.",
+      "text": "Anthropic released Claude Fable 5.2 on 9 November and Google opened Gemini 4 Carbon to paying users on 10 November; GitHub added each one to Copilot on its launch day.",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · US · 10 November",
+          "title": "Anthropic sets its IPO terms",
+          "text": "Anthropic is offering 825 million shares at $70 to $78 each, to be listed on Nasdaq under the ticker ANT; the roadshow is the series of meetings where a company presents its shares to investors before the final price is set. The Next Web, citing Reuters, reports the sale could raise up to $64.4B, plus a separate $26B sale of shares to large investors led by Google, Nvidia and AMD, with trading due to start on 19 November.",
+          "why": "It would be the first time the public can buy shares in Anthropic; at the top of the range, Reuters puts the company’s value at about $1.4 trillion when all stock options are counted, or closer to $1 trillion without them.",
+          "figure": "$70–78",
+          "figureLabel": "Price range per share",
+          "url": "https://www.anthropic.com/news/roadshow-launch",
+          "sources": [
+            {
+              "name": "Anthropic newsroom",
+              "url": "https://www.anthropic.com/news/roadshow-launch"
+            },
+            {
+              "name": "The Next Web (citing Reuters)",
+              "url": "https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation"
+            }
+          ]
+        },
+        {
+          "label": "Market · US · 12 November",
+          "title": "Nvidia’s CEO Jensen Huang steps down",
+          "text": "Nvidia said its co-founder left his roles as president, CEO and board member with immediate effect, without giving a reason; CFO Colette Kress becomes interim CEO and Harvey C. Jones the board’s first chair while a permanent successor is sought. AP reports the shares fell about 5% that afternoon, more than 30% below their record of a month earlier, after weeks of press reports about Huang’s private life.",
+          "why": "Nvidia, valued at more than $4 trillion according to AP, sells the chips used in many AI data centres, so the news moved other AI stocks: CoreWeave, in which Nvidia holds about 13%, fell more than 7%. Its quarterly results are due on 17 November.",
+          "figure": "−5%",
+          "figureLabel": "Nvidia shares on 12 November (AP)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+          "sources": [
+            {
+              "name": "Nvidia press release (SEC filing)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+            },
+            {
+              "name": "AP (via BNN Bloomberg)",
+              "url": "https://www.bnnbloomberg.ca/investing/2026/11/12/nvidia-sell-off-continues-after-ceo-jensen-huang-steps-down/"
+            }
+          ]
+        },
+        {
+          "label": "Market · France · 13 November",
+          "title": "French startups raise €118.2M, 70% in AI",
+          "text": "Maddyness counted 8 funding rounds by French startups for €118.2M, an average of €14.8M per deal. The largest were Resilience (€48M), which builds digital tools to monitor cancer patients, and Orakl Oncology (€30.7M), which models tumours for cancer research.",
+          "why": "Three AI-based startups took €82.7M, about 70% of the total, and health led the week, after a €22.1M week made mostly of seed rounds (a startup’s first significant funding).",
+          "figure": "€118.2M",
+          "figureLabel": "Raised by 8 French startups",
+          "url": "https://www.maddyness.com/2026/11/13/les-startups-francaises-ont-leve-118-millions-deuros-cette-semaine-2/",
+          "sources": [
+            {
+              "name": "Maddyness (MaddyMoney)",
+              "url": "https://www.maddyness.com/2026/11/13/les-startups-francaises-ont-leve-118-millions-deuros-cette-semaine-2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · France · 10 November",
+          "title": "French unemployment stable, youth rate up",
+          "text": "France’s unemployment rate was 8.2% in the third quarter of 2026, down 0.1 point on the quarter and up 0.4 point on a year (Insee). Among 15–24 year olds who are working or looking for work, it reached 21.0%, down 0.5 point on the quarter but up 1.6 points on a year.",
+          "why": "Fewer young people have a job: the employment rate of 15–24 year olds fell to 33.7%, 0.8 point lower than a year earlier (many in this age group are students, which keeps the rate low).",
+          "figure": "8.2%",
+          "figureLabel": "Unemployment rate, Q3 2026",
+          "url": "https://insee.fr/fr/statistiques/9118603",
+          "sources": [
+            {
+              "name": "Insee, Informations rapides",
+              "url": "https://insee.fr/fr/statistiques/9118603"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · Australia · 12 November",
+          "title": "Job cuts blamed on AI face scrutiny",
+          "text": "Reuters reports that unions and a senator accuse companies such as Qantas, which announced 850 job cuts in October, of “AI washing”: presenting layoffs or offshoring as an effect of AI. Australia’s central bank says AI has not yet caused widespread job losses but sees “tentative signs of adjustment” in AI-exposed jobs.",
+          "why": "A University of Sydney professor quoted by Reuters notes that companies face less criticism when they present layoffs as an AI transformation; Australia’s unemployment rate is at a five-year high of 4.7%.",
+          "figure": "850",
+          "figureLabel": "Qantas job cuts announced in October",
+          "url": "https://www.insurancejournal.com/news/international/2026/11/12/892331.htm",
+          "sources": [
+            {
+              "name": "Reuters (via Insurance Journal)",
+              "url": "https://www.insurancejournal.com/news/international/2026/11/12/892331.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "note": "No price changes this week for the main vibe-coding tools (Lovable, Bolt, Replit, Cursor, v0). v0 now lets ChatGPT Business subscribers use their ChatGPT plan instead of v0 credits, and Replit’s Agent can set up Google Ads campaigns, which run only after you approve the spending.",
+      "articles": [
+        {
+          "label": "AI tools · Global · 9 November",
+          "title": "Anthropic releases Claude Fable 5.2",
+          "text": "The model, built for hard technical work such as coding and science, is available to all Claude users, with extra usage on paid plans, and to developers through the API at $8 per million input tokens and $40 per million output tokens. Anthropic says it answers up to 30% faster than Fable 5.1; a twin model, Mythos 5.2, is reserved for vetted cybersecurity and life-science organisations.",
+          "why": "On FrontierSWE v2, a test built from real coding tasks, Anthropic reports 69.9% for Fable 5.2 against 62.3% for Opus 5.5; GitHub made it available on paid Copilot plans the same day.",
+          "figure": "$8 / $40",
+          "figureLabel": "API price per million tokens, in / out",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "sources": [
+            {
+              "name": "Anthropic (announcement)",
+              "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+            },
+            {
+              "name": "GitHub Changelog",
+              "url": "https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 10 November",
+          "title": "Google opens Gemini 4 Carbon to paying users",
+          "text": "Gemini 4 Carbon, Google’s most capable model, is aimed at long, multi-step tasks; it is rolling out to Google AI Ultra subscribers in the Gemini app and to paying developers through the API, with no access announced for free users. The API costs $2 per million input tokens and $10 per million output tokens until 30 November, then $4 and $20.",
+          "why": "Google says its other model, Gemini 4 Argon, remains the better choice for most coding and office work, while Carbon spends more tokens reasoning on harder tasks: choosing a model is now also a choice of cost.",
+          "figure": "$2 / $10",
+          "figureLabel": "Launch API price until 30 November",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "sources": [
+            {
+              "name": "Google Blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+            },
+            {
+              "name": "GitHub Changelog",
+              "url": "https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global · 9–13 November",
+          "title": "Copilot adds new models, retires older ones",
+          "text": "Paid Copilot users can now pick Claude Fable 5.2, Gemini 4 Carbon and the faster Gemini 4 Hydrogen, billed at the model makers’ list prices under usage-based billing. On 14 December, six older models, including Claude Fable 5 and Gemini 4 Argon, will be removed from all Copilot experiences, each with a suggested replacement.",
+          "why": "Teams that name a specific model in their workflows or integrations must update them before 14 December; on Business and Enterprise accounts, replacements switch on automatically unless an admin has turned that default off.",
+          "figure": "14 Dec",
+          "figureLabel": "Six older models removed",
+          "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+          "sources": [
+            {
+              "name": "GitHub Changelog (deprecations)",
+              "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
+            },
+            {
+              "name": "GitHub Changelog (Gemini 4 Hydrogen)",
+              "url": "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 13 November",
+          "title": "Cloudflare adds spending limits that pause services",
+          "text": "Pay-as-you-go Cloudflare customers can now set a spending limit and alert thresholds per product; when the limit is hit, Cloudflare can pause the product and reject new requests, while static files keep being served. The feature is in beta and covers Workers (code that runs on Cloudflare’s servers) and Durable Objects at launch.",
+          "why": "Cloud bills grow with usage, so a bug, a traffic spike or a stolen key can run up costs overnight; a hard cap swaps that risk for the risk of the service going offline.",
+          "figure": "Beta",
+          "figureLabel": "Workers and Durable Objects first",
+          "url": "https://blog.cloudflare.com/spend-management/",
+          "sources": [
+            {
+              "name": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/spend-management/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 10 November",
+          "title": "Dependabot alerts pause on inactive repositories",
+          "text": "Dependabot warns when a project uses a library with a known security flaw; from 8 December, GitHub will turn off these alerts on most repositories with no activity for a year and archive existing alerts, which come back after any push. Since 9 November, secret scanning can also find leaked keys in GitHub Actions logs, in public preview for Enterprise Cloud customers with GitHub’s security licences.",
+          "why": "Old side projects stop sending alerts nobody reads, but an abandoned repository whose code is still running somewhere will no longer warn its owner about new flaws.",
+          "figure": "8 Dec",
+          "figureLabel": "Alerts pause after a year of inactivity",
+          "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories",
+          "sources": [
+            {
+              "name": "GitHub Changelog (Dependabot)",
+              "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories"
+            },
+            {
+              "name": "GitHub Changelog (secret scanning)",
+              "url": "https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris · City of Paris · 13 November",
+          "title": "Paris opens its 2027–2030 incubator label",
+          "text": "The City of Paris is selecting incubators, accelerators and other startup support programmes for its label, which gives the startups they host access to the Fonds parisien pour l’innovation, co-funded by the City and Bpifrance. The call page was updated on 13 November; application files go online on 16 November and applications close on 16 December.",
+          "why": "The label decides which Paris programmes can open this public funding to their startups; the City says it will pay particular attention to health, sustainable food and urban living, environmental and social impact, and diversity in entrepreneurship.",
+          "figure": "16 Dec",
+          "figureLabel": "Application deadline",
+          "url": "https://www.paris.fr/pages/appel-a-candidatures-incubateurs-de-la-ville-de-paris-2027-2030-37195",
+          "sources": [
+            {
+              "name": "Ville de Paris",
+              "url": "https://www.paris.fr/pages/appel-a-candidatures-incubateurs-de-la-ville-de-paris-2027-2030-37195"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · EU · 11 November",
+          "title": "Brussels proposes a Digital Fairness Act",
+          "text": "The European Commission’s proposal would ban dark patterns (manipulative designs), require free trials to become paid plans only with active consent, make online cancellation possible in a few clicks and let users switch off features designed to encourage compulsive use. Paid loot boxes and pay-to-progress mechanics would be banned for minors, and fines could reach 6% of a company’s global annual turnover.",
+          "why": "It would apply to any business selling to people in the EU, wherever it is based; the text now goes to the European Parliament and member states, a process The Next Web expects to take years.",
+          "figure": "6%",
+          "figureLabel": "Maximum fine, share of global turnover",
+          "url": "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal%20for%20a%20Digital%20Fairness%20Act.pdf",
+          "sources": [
+            {
+              "name": "European Commission (proposal)",
+              "url": "https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal%20for%20a%20Digital%20Fairness%20Act.pdf"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/eu-digital-fairness-act-loot-boxes-dark-patterns"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "17 Nov.",
+      "title": "Nvidia quarterly results",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+      "text": "First results since the CEO change; release around 1:20 p.m. Pacific time."
+    },
+    {
+      "date": "18–19 Nov.",
+      "title": "Tech Show Paris, Porte de Versailles",
+      "url": "https://www.techshowparis.fr/en/espace-startups",
+      "text": "Cloud, AI, cybersecurity, DevOps and data centres, with a startup area."
+    },
+    {
+      "date": "19 Nov.",
+      "title": "Anthropic’s first trading day (reported)",
+      "url": "https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation",
+      "text": "Date reported by The Next Web, citing Reuters; the final share price is not yet set."
+    },
+    {
+      "date": "27–30 Nov.",
+      "title": "Hi!ckathon 2026, Palaiseau",
+      "url": "https://hi-paris.fr/event/hickathon-2026-the-hi-paris-ai-data-science-challenge/",
+      "text": "Student AI hackathon (IP Paris, HEC and partner schools); pre-registration open."
+    },
+    {
+      "date": "2 Dec.",
+      "title": "AI Act: next obligations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744",
+      "text": "New ban on “nudifier” apps; older generative AI must mark synthetic content."
+    },
+    {
+      "date": "2–4 Dec.",
+      "title": "Adopt AI student hackathon, Grand Palais",
+      "url": "https://www.numerique.gouv.fr/agenda/hackathon-desinformation-souverainete-democratique-adopt-ai-2026/",
+      "text": "On disinformation and democratic sovereignty, for students of French schools; Adopt AI summit 3–4 Dec."
+    },
+    {
+      "date": "14 Dec.",
+      "title": "GitHub Copilot model deprecations",
+      "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+      "text": "Six older models removed; workflows must switch to the suggested replacements."
+    }
+  ],
+  "concept": {
+    "name": "Open source",
+    "whatItIs": "Software whose code is published so anyone can read, use, change and share it, under a licence that sets the conditions. Many open-source projects are maintained by volunteers or small teams, often supported by companies that depend on them.",
+    "thinkOfIt": "A shared recipe book: anyone can cook from it, suggest corrections or publish a variation, but someone still has to review the suggestions and keep the book in order.",
+    "seenThisWeek": "GitHub’s Dependabot, whose alerts will pause on inactive repositories, watches the open-source libraries a project depends on for known flaws; on 9 November Cloudflare also began paying maintainers of Vite, ESLint, Prettier and other open-source tools, citing the rising number of AI-generated pull requests they must review.",
+    "inPractice": "Most web apps, including those generated by vibe-coding tools, are assembled from many open-source libraries listed in a file such as package.json; each library’s licence (MIT, Apache, GPL…) says what may be done with its code, and its security depends on maintainers fixing flaws and on projects installing the updates."
+  },
+  "number": {
+    "value": "21.0%",
+    "label": "Insee · Q3 2026",
+    "text": "Unemployment rate of 15–24 year olds in France in the third quarter of 2026, among those working or looking for work, up 1.6 points in a year.",
+    "source": {
+      "name": "Insee",
+      "url": "https://insee.fr/fr/statistiques/9118603"
+    }
+  },
+  "terms": [
+    {
+      "term": "Deprecation",
+      "definition": "An announcement that a feature, model or version will be removed on a set date, giving users time to move to its replacement."
+    },
+    {
+      "term": "Dependency",
+      "definition": "An outside library or package a project needs to work. A typical web app has hundreds, listed in files such as package.json."
+    },
+    {
+      "term": "Benchmark",
+      "definition": "A standard test used to compare AI models or software on the same tasks, such as solving coding problems. Scores are often published by the model makers themselves."
+    },
+    {
+      "term": "Usage-based billing",
+      "definition": "Paying for what you actually use (requests, tokens, computing time) rather than a flat monthly fee, so the bill rises and falls with activity."
+    },
+    {
+      "term": "Secret",
+      "definition": "A password, API key or token that gives access to a service. Secret scanning looks for secrets accidentally left in code or logs."
+    },
+    {
+      "term": "Dark pattern",
+      "definition": "A design that pushes users into choices they did not intend, such as a hidden cancel button or a fake countdown."
+    }
+  ]
+}
