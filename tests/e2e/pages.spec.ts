@@ -2,17 +2,14 @@ import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import { LINKEDIN_URL, CONTACT_EMAIL } from '../../src/data/site';
 import { TEAM } from '../../src/data/team';
-import { PAGES } from './paths';
+import { PAGES, latestIssue } from './paths';
 
 test('home shows the latest issue automatically', async ({ page }) => {
   await page.goto('/en/');
-  await expect(page.locator('.home-tops .top-story h3')).toHaveText([
-    'GitHub turns Copilot into a control centre for AI agents.',
-    'Anthropic files publicly for its stock market listing.',
-    'Microsoft offers voluntary buyouts to about 60,000 employees.',
-  ]);
-  await expect(page.locator('.number-card strong')).toHaveText('40%');
-  expect(readFileSync('src/pages/[lang]/index.astro', 'utf8')).not.toContain('GitHub turns Copilot');
+  const latest = latestIssue();
+  await expect(page.locator('.home-tops .top-story h3')).toHaveText(latest.topStories.map((s: { title: string }) => s.title));
+  await expect(page.locator('.number-card strong')).toHaveText(latest.number.value);
+  expect(readFileSync('src/pages/[lang]/index.astro', 'utf8')).not.toContain(latest.topStories[0].title);
 });
 
 test('home in French', async ({ page }) => {
