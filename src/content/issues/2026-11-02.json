@@ -1,0 +1,391 @@
+{
+  "date": "2026-11-02",
+  "week": 45,
+  "title": "AI stocks suffer their worst day since April 2025, Anthropic's IPO filing shows nearly $17B in quarterly revenue, Next.js fixes seven security flaws",
+  "oneLine": "AI stocks had their worst day since April 2025, Anthropic's updated IPO filing showed nearly $17B in quarterly revenue as investors questioned its timing, Marvell agreed a $115B deal for Lumentum, and Next.js fixed seven security flaws.",
+  "period": "News from 2 to 8 November 2026 · updated 9 November 2026",
+  "topStories": [
+    {
+      "label": "Market",
+      "title": "AI stocks suffer their worst day since April 2025.",
+      "text": "On 5 November the S&P 500 fell 4.4% and the Nasdaq 5.5%, with Nvidia down 9.3% and AMD down 17.3%, as investors worried that higher borrowing costs and possible pauses on data-centre construction could slow AI spending.",
+      "url": "https://www.ajc.com/news/2026/11/a-brutal-sell-off-for-ai-stocks-sends-wall-street-reeling-and-the-sp-500-tumbles-44/"
+    },
+    {
+      "label": "Market",
+      "title": "Anthropic's updated IPO filing shows nearly $17B in quarterly revenue.",
+      "text": "The amended filing of 2 November shows revenue about 12 times higher than a year earlier, but also an operating loss; on 6 November, Reuters reported that potential investors doubt the listing can stay on its November schedule.",
+      "url": "https://thenextweb.com/news/anthropic-ipo-filing-17bn-revenue-commitments"
+    },
+    {
+      "label": "Dev tools",
+      "title": "Next.js fixes seven security flaws, some of which could show one user's data to another.",
+      "text": "Versions 16.4.5 and 15.5.29 of the popular React framework, released on 3 November, fix several bugs in its cache, where pages and data are stored to load faster.",
+      "url": "https://nextjs.org/blog/november-2026-security-release"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · US",
+          "title": "A brutal sell-off hits AI stocks (5 November)",
+          "text": "The S&P 500, an index of 500 large US companies, fell 4.4% and the tech-heavy Nasdaq 5.5%, ending 11.9% below its record of last month; Nvidia lost 9.3% and AMD 17.3%. AP links the fall to the cost of borrowing money to build data centres, fears of an AI bubble, and worries about possible pauses on new data centres after Democratic wins in the midterm elections.",
+          "why": "The fall hit companies with strong results too: two days earlier, AMD had reported record quarterly revenue of $13.4B, up 45%, and data-centre revenue up 97%.",
+          "url": "https://www.ajc.com/news/2026/11/a-brutal-sell-off-for-ai-stocks-sends-wall-street-reeling-and-the-sp-500-tumbles-44/",
+          "sources": [
+            {
+              "name": "AP (via The Atlanta Journal-Constitution)",
+              "url": "https://www.ajc.com/news/2026/11/a-brutal-sell-off-for-ai-stocks-sends-wall-street-reeling-and-the-sp-500-tumbles-44/"
+            },
+            {
+              "name": "AMD results (SEC filing)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm"
+            }
+          ]
+        },
+        {
+          "label": "Market · US",
+          "title": "Anthropic's IPO: nearly $17B in quarterly revenue, and doubts on timing (2 and 6 November)",
+          "text": "An amended S-1, the document required before listing on the US stock market, shows third-quarter revenue of nearly $17B, about 12 times a year earlier, and an operating loss of about $567M after a profit of about $974M in the second quarter; Anthropic plans to list on Nasdaq as ANT before the end of November. On 6 November, Reuters reported, citing four unnamed people, that potential investors doubt the roadshow (the investor meetings before the share price is set) can start the week of 9 November, at a discussed valuation of $1.5 trillion.",
+          "why": "The filing lists $895.4B of future purchase commitments, almost all for computing power, with about $448B due by 2030: the listing will show how public investors value that scale of AI spending.",
+          "url": "https://thenextweb.com/news/anthropic-ipo-filing-17bn-revenue-commitments",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/anthropic-ipo-filing-17bn-revenue-commitments"
+            },
+            {
+              "name": "Reuters (via BNN Bloomberg)",
+              "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/11/06/ai-backlash-could-threaten-anthropic-ipo-timing-potential-investors-say-reuters-exclusive/"
+            }
+          ]
+        },
+        {
+          "label": "Market · US",
+          "title": "Marvell agrees to buy Lumentum in a $115B all-stock deal (2 November)",
+          "text": "Chipmaker Marvell will give 4.5 of its own shares for each Lumentum share (an all-stock deal, with no cash), valuing the maker of lasers and optical parts for data centres at about $115B including debt. Lumentum shareholders would own about 33% of the combined company, and the deal is expected to close in the first half of 2028.",
+          "why": "Data centres increasingly move data with light rather than electricity; The Next Web says Bloomberg ranks it as the largest deal of 2026 by equity value.",
+          "url": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-i",
+          "sources": [
+            {
+              "name": "Marvell Investor Relations",
+              "url": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-i"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/marvell-lumentum-acquisition-115bn-all-stock"
+            }
+          ]
+        },
+        {
+          "label": "Market · France",
+          "title": "French startups raise €22.1M this week, €614.7M in October",
+          "text": "Maddyness counted €22.1M raised by 8 French startups this week, 7 of them seed rounds (a startup's first significant funding); the largest was Gallium Defense, €7.1M for a low-cost radar that detects drones. In October, French Tech raised €614.7M across 44 deals, up 4.3% on a year earlier, with Pigment's $250M round alone making up 36.2% of the total.",
+          "why": "Fewer deals, bigger cheques: the number of October rounds fell from 62 to 44 in a year, so one or two large rounds now decide whether a month looks strong.",
+          "url": "https://www.maddyness.com/2026/11/06/les-startups-francaises-ont-leve-22-millions-deuros-cette-semaine/",
+          "sources": [
+            {
+              "name": "Maddyness (weekly total)",
+              "url": "https://www.maddyness.com/2026/11/06/les-startups-francaises-ont-leve-22-millions-deuros-cette-semaine/"
+            },
+            {
+              "name": "Maddyness (October total)",
+              "url": "https://www.maddyness.com/2026/11/03/portee-par-pigment-la-french-tech-leve-6147-millions-deuros-en-octobre/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · US",
+          "title": "Tech job cuts at their lowest of 2026 in October, but up 21% over the year (5 November)",
+          "text": "US employers announced 5,576 tech job cuts in October, the sector's lowest monthly figure this year, according to outplacement firm Challenger, Gray & Christmas; since January, tech cuts total 171,501, up 21% on the same period of 2025. Across all sectors, 121,401 cuts announced this year were attributed to AI, about 20% of the total.",
+          "why": "Monthly cuts are slowing while the yearly total stays high; official figures published the next day put US unemployment at 4.1% overall but 7.5% for 20 to 24-year-olds.",
+          "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/",
+          "sources": [
+            {
+              "name": "Challenger, Gray & Christmas",
+              "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/"
+            },
+            {
+              "name": "US Bureau of Labor Statistics (October jobs report)",
+              "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · Global",
+          "title": "Canva restructures 22% of its staff, Squarespace cuts 19% (2 and 4 November)",
+          "text": "Canva says 1,271 employees (22%) face a layoff, a changed role or a move, without saying how many jobs will go; its CEO cites growth slowing for the first time in a decade. Website builder Squarespace is cutting about 19% of its workforce, around 300 people, to simplify how it operates.",
+          "why": "Both sell tools to create designs and websites, a market TechCrunch says AI \"vibe-coding\" builders such as Lovable have reshaped.",
+          "url": "https://www.theregister.com/a/5307422",
+          "sources": [
+            {
+              "name": "The Register (Canva)",
+              "url": "https://www.theregister.com/a/5307422"
+            },
+            {
+              "name": "TechCrunch (Squarespace)",
+              "url": "https://techcrunch.com/2026/11/02/web-host-squarespace-lays-off-19-of-its-employees/"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · France",
+          "title": "One junior job ad in five now asks for AI skills (5 November)",
+          "text": "JobTeaser analysed more than 400,000 internship, work-study (alternance) and first-job offers posted on its platform in France: 20.1% mentioned AI skills in the first half of 2026, against 6.3% in 2022. The share reaches 44% in tech and engineering roles and 64% in the digital and IT sector.",
+          "why": "Soft skills still dominate: ads list on average seven behavioural skills for every three technical ones, and mentions of leadership have risen 232% since 2023.",
+          "url": "https://www.lemondeinformatique.fr/it-direction/2026-11-05-1-poste-junior-sur-5-exige-desormais-des-competences-en-ia",
+          "sources": [
+            {
+              "name": "Le Monde Informatique",
+              "url": "https://www.lemondeinformatique.fr/it-direction/2026-11-05-1-poste-junior-sur-5-exige-desormais-des-competences-en-ia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "note": "No pricing or free-plan changes this week for the main vibe-coding tools (Lovable, Bolt, Replit, Cursor, v0); Lovable added a PayPal connector and the new OpenAI image models.",
+      "articles": [
+        {
+          "label": "AI tools · Global",
+          "title": "ChatGPT Images 2.6 makes animated GIFs (4 November)",
+          "text": "ChatGPT can now turn a text prompt or an uploaded photo into an animated GIF, then change its speed or edit single frames; OpenAI says the rollout covers all ChatGPT and Codex users on web, desktop and mobile. Developers get two new image models through the API: GPT-Image-2.6 Flare, built for speed, and Sunburst, built for quality.",
+          "why": "OpenAI says people now create more than 4 billion images a week, up from 3 billion in September; its older image models in the API shut down on 1 December.",
+          "url": "https://thenextweb.com/news/chatgpt-animated-gifs-images-2-6-openai",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/chatgpt-animated-gifs-images-2-6-openai"
+            },
+            {
+              "name": "OpenAI API deprecations",
+              "url": "https://developers.openai.com/api/docs/deprecations"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global",
+          "title": "This week's notable launches on Product Hunt",
+          "text": "beacon.sh, a free, open-source memory layer that lets AI coding agents such as Claude Code, Cursor or Codex reuse what they learned in past sessions, finished first of the week. Wanaka Studio (2nd) builds 3D browser games from a description, and Floot Payments (8th) adds Stripe payments to apps built with ChatGPT or Claude by asking in plain English.",
+          "why": "Tools built for AI agents filled most of the week's top 10, from agent memory to gateways that connect agents to other software.",
+          "url": "https://www.producthunt.com/leaderboard/weekly/2026/45",
+          "sources": [
+            {
+              "name": "Weekly leaderboard",
+              "url": "https://www.producthunt.com/leaderboard/weekly/2026/45"
+            },
+            {
+              "name": "beacon.sh",
+              "url": "https://www.producthunt.com/products/asymptotelabs"
+            },
+            {
+              "name": "Floot",
+              "url": "https://www.producthunt.com/products/floot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global",
+          "title": "Next.js fixes seven flaws, several in its cache (3 November)",
+          "text": "Next.js 16.4.5 and 15.5.29 fix one high-severity and six medium-severity flaws in the React framework made by Vercel. In several of them, under specific conditions, cached data generated for one user or one customer (a \"tenant\") could be served to another, and one could expose cookie values to scripts on the page.",
+          "why": "A fix only reaches an app once its team installs the new version and redeploys; Netlify says 4 of the 7 flaws affect sites it hosts, and one also needs its Next.js adapter updated to 5.16.6.",
+          "url": "https://nextjs.org/blog/november-2026-security-release",
+          "sources": [
+            {
+              "name": "Next.js Blog",
+              "url": "https://nextjs.org/blog/november-2026-security-release"
+            },
+            {
+              "name": "Netlify Changelog",
+              "url": "https://www.netlify.com/changelog/2026-11-03-nextjs-security-vulnerabilities/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global",
+          "title": "Stolen keys: a Trigger.dev breach and Google's \"LLMjacking\" report (2 and 6 November)",
+          "text": "Trigger.dev, a platform that runs background jobs and AI agents for apps, reported that an attacker obtained API keys for 0.66% of its customers and could read their environment variables, where apps keep passwords and keys. Google's threat intelligence team describes \"LLMjacking\": criminals using stolen cloud or AI keys, some found in public GitHub repositories, to run AI models on the victim's bill.",
+          "why": "A leaked AI key now costs money directly: Google saw fraudulent charges above $100,000 in a single day and up to $1 million for some organisations, and lists budget alerts, spending caps and narrowly scoped keys among its defences.",
+          "url": "https://trigger.dev/blog/security-incident-report-nov-2026",
+          "sources": [
+            {
+              "name": "Trigger.dev incident report",
+              "url": "https://trigger.dev/blog/security-incident-report-nov-2026"
+            },
+            {
+              "name": "Google Cloud Blog (Threat Intelligence)",
+              "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global",
+          "title": "Supabase CLI v3 works on your local database by default (2 November)",
+          "text": "In version 3 of Supabase's command-line tool, database commands act on the local copy of a project unless the --remote flag is added, and commands that change a hosted project ask for confirmation, with \"No\" as the default answer. Automated pipelines that test and deploy code (CI) now fail on such changes unless they pass --yes.",
+          "why": "A typo or an AI coding agent can no longer change a live database by accident; in return, a command run without --remote only updates the local copy.",
+          "url": "https://supabase.com/changelog/supabase-cli-v3",
+          "sources": [
+            {
+              "name": "Supabase Changelog",
+              "url": "https://supabase.com/changelog/supabase-cli-v3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris",
+          "title": "STATION F names its Future 40 (4 November)",
+          "text": "For the eighth year, STATION F picked the 40 most promising startups on its campus, about 4% of the roughly 1,000 based there, on growth and early successes rather than money raised. Together they have raised €110M; 31 are at pre-seed or seed stage, 14 come from the F/ai programme, and AI and robotics dominate.",
+          "why": "The Next Web reports that companies linked to STATION F raised about €2 billion in 2026, up from more than €1.5 billion in 2025; the 320 startups from past Future 40 lists have raised €1.2 billion.",
+          "url": "https://www.maddyness.com/2026/11/04/future-40-station-f-devoile-sa-nouvelle-selection-de-ses-meilleures-pepites/",
+          "sources": [
+            {
+              "name": "Maddyness",
+              "url": "https://www.maddyness.com/2026/11/04/future-40-station-f-devoile-sa-nouvelle-selection-de-ses-meilleures-pepites/"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/station-f-future-40-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · EU",
+          "title": "Brussels says TikTok's \"For You\" feed breaches the DSA (6 November)",
+          "text": "In preliminary findings, the European Commission says TikTok's recommendation system can keep serving similar content, for example on sadness, isolation or body image, creating \"rabbit holes\" that may harm users' mental health, especially minors. It asks TikTok to give more weight to users' stated preferences, stop using viewing time to recommend videos and make controls easier to use; TikTok calls the findings \"fundamentally inaccurate\".",
+          "why": "The Digital Services Act (DSA) is the EU law on large online platforms; this is the third set of preliminary findings against TikTok this year, after addictive design and children's privacy.",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2364",
+          "sources": [
+            {
+              "name": "European Commission",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2364"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://fr.euronews.com/2026/11/06/lue-presse-tiktok-de-modifier-un-flux-pour-toi-juge-nocif-et-contraire-au-dsa"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "9 and 16 Nov.",
+      "title": "GitHub test blocks of pull_request_target",
+      "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
+      "text": "Blocked runs fail 16:00–18:00 UTC in public repos; permanent block from 2 Dec."
+    },
+    {
+      "date": "9–12 Nov.",
+      "title": "Web Summit, Lisbon",
+      "url": "https://websummit.com/",
+      "text": "Major European conference: startups, investors, policy."
+    },
+    {
+      "date": "18–19 Nov.",
+      "title": "Tech Show Paris, Porte de Versailles",
+      "url": "https://www.techshowparis.fr/en/espace-startups",
+      "text": "AI, cloud, cybersecurity and data trade show."
+    },
+    {
+      "date": "19 Nov.",
+      "title": "AI Builders Meetup by Databricks x OpenAI, STATION F",
+      "url": "https://stationf.co/events",
+      "text": "Evening meetup, 18:00–22:30, registration required."
+    },
+    {
+      "date": "27–30 Nov.",
+      "title": "Hi!ckathon 2026, Palaiseau",
+      "url": "https://hi-paris.fr/event/hickathon-2026-the-hi-paris-ai-data-science-challenge/",
+      "text": "Student AI hackathon (IP Paris, HEC, partner schools); registration opens soon."
+    },
+    {
+      "date": "1 Dec.",
+      "title": "OpenAI retires older image models",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "text": "gpt-image-1-mini, gpt-image-1.5 and chatgpt-image-latest replaced by GPT-Image-2.6."
+    },
+    {
+      "date": "2 Dec.",
+      "title": "AI Act: next obligations",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744",
+      "text": "New ban on \"nudifier\" apps; older generative AI must mark synthetic content."
+    }
+  ],
+  "concept": {
+    "name": "Cache",
+    "whatItIs": "A store of ready-made results (a page, an image, the answer to a database query) kept close at hand so they can be served again quickly instead of being rebuilt for every visitor.",
+    "thinkOfIt": "A café that prepares the most popular sandwiches in advance: service is faster, as long as each customer gets the order meant for them.",
+    "seenThisWeek": "Several of the seven Next.js flaws fixed on 3 November were cache bugs, where data stored for one user or customer could be served to another; Netlify also asks sites to clear their caches after updating.",
+    "inPractice": "When a site shows an old version after a change, a cache is often the reason; hosting dashboards offer a \"purge\" or \"clear cache\" button, and frameworks such as Next.js let developers choose what is cached and for whom."
+  },
+  "number": {
+    "value": "121,401",
+    "text": "US job cuts announced since January 2026 that employers attributed to AI, about 20% of all announced cuts this year.",
+    "source": {
+      "name": "Challenger, Gray & Christmas",
+      "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/"
+    }
+  },
+  "terms": [
+    {
+      "term": "Framework",
+      "definition": "A ready-made structure for building apps, with tools for pages, routing and data. Next.js is a framework built on React."
+    },
+    {
+      "term": "CLI (command-line interface)",
+      "definition": "A tool you use by typing commands in a terminal instead of clicking buttons, like the Supabase CLI."
+    },
+    {
+      "term": "Environment variable",
+      "definition": "A setting stored outside the code, often in a .env file, used for secrets such as API keys and database passwords."
+    },
+    {
+      "term": "Tenant (multi-tenant)",
+      "definition": "One customer of a shared service. In a multi-tenant app, many customers use the same servers, and their data must stay separate."
+    },
+    {
+      "term": "Breaking change",
+      "definition": "An update that stops some existing code or scripts from working until they are adapted, often shipped in a new major version (v2 to v3)."
+    },
+    {
+      "term": "Seed round",
+      "definition": "A startup's first significant funding from investors, usually used to build the product and find first customers."
+    }
+  ]
+}
