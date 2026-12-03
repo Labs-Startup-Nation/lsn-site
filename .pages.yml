@@ -105,8 +105,8 @@ content:
               - { name: title, label: Titre, type: string, required: true }
               - { name: text, label: Ce qui s'est passé, type: text, required: true }
               - { name: why, label: Pourquoi c'est important, type: text, required: true }
-              - { name: figure, label: Chiffre clé, type: string, required: true, description: Ex. « 60,000 ». }
-              - { name: figureLabel, label: Légende du chiffre, type: string, required: true }
+              - { name: figure, label: Chiffre clé, type: string, description: Facultatif. Ex. « 60,000 ». À remplir avec sa légende, ou les deux vides. }
+              - { name: figureLabel, label: Légende du chiffre, type: string, description: Facultatif, mais obligatoire si un chiffre clé est donné. }
               - name: url
                 label: Lien principal
                 type: string

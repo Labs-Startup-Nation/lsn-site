@@ -18,12 +18,25 @@
       "accent": "ember",
       "articles": [
         {
-          "label": "Market \u00b7 Test",
+          "label": "Market · Test",
           "title": "One article",
           "text": "Some text.",
           "why": "Because it is a test.",
           "figure": "1",
           "figureLabel": "Article",
+          "url": "https://example.org/article",
+          "sources": [
+            {
+              "name": "Example",
+              "url": "https://example.org/source"
+            }
+          ]
+        },
+        {
+          "label": "Market · Test",
+          "title": "An article without a key figure",
+          "text": "Some text.",
+          "why": "Because it is a test.",
           "url": "https://example.org/article",
           "sources": [
             {

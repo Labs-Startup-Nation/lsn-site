@@ -18,7 +18,7 @@ const ul = lang === 'en' ? undefined : lang; // UI text inside English content
     <p class="st">{article.text}</p>
     <p class="st why"><b lang={ul}>{t(lang, 'issue.why')}</b>{article.why}</p>
     <div class="foot">
-      <div class="fig"><strong>{article.figure}</strong><span>{article.figureLabel}</span></div>
+      {article.figure && <div class="fig"><strong>{article.figure}</strong><span>{article.figureLabel}</span></div>}
       <Button href={article.url} variant="sun" lang={ul}>{t(lang, 'issue.readStory')}</Button>
     </div>
     <p class="src"><span lang={ul}>{t(lang, article.sources.length > 1 ? 'issue.sources' : 'issue.source')}</span>{' '}

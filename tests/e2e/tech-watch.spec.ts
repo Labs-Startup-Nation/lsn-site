@@ -57,6 +57,15 @@ test.describe('Issue page', () => {
     await expect(page.getByRole('link', { name: 'Download the PDF carousel' })).toHaveAttribute('href', '/pdf/2026-01-12.pdf');
   });
 
+  test('a card without a key figure shows no empty figure box', async ({ page }) => {
+    await page.goto('/en/tech-watch/2026-01-12');
+    const cards = page.locator('article.card');
+    await expect(cards).toHaveCount(2);
+    await expect(cards.nth(0).locator('.fig')).toHaveCount(1);
+    await expect(cards.nth(1).locator('.fig')).toHaveCount(0);
+    await expect(cards.nth(1).getByRole('link', { name: 'Read the story' })).toBeVisible();
+  });
+
   test('French page says the issue is in English', async ({ page }) => {
     await page.goto('/fr/tech-watch/2026-10-26');
     await expect(page.locator('html')).toHaveAttribute('lang', 'fr');

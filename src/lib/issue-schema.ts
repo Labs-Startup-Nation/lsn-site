@@ -9,16 +9,22 @@ const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Must be YYYY-MM-DD');
 
 export const ACCENTS = ['ember', 'tangerine', 'sky', 'salmon'] as const;
 
-const article = z.object({
-  label: text,
-  title: text,
-  text: text,
-  why: text,
-  figure: text,
-  figureLabel: text,
-  url: https,
-  sources: z.array(z.object({ name: text, url: https })).min(1),
-});
+// The key figure is optional (issues before week 46 have none), but comes with its caption.
+const article = z
+  .object({
+    label: text,
+    title: text,
+    text: text,
+    why: text,
+    figure: optional(text),
+    figureLabel: optional(text),
+    url: https,
+    sources: z.array(z.object({ name: text, url: https })).min(1),
+  })
+  .refine((a) => (a.figure === undefined) === (a.figureLabel === undefined), {
+    message: 'Give both the key figure and its caption, or neither',
+    path: ['figure'],
+  });
 
 export const issueSchema = z.object({
   date: isoDate,

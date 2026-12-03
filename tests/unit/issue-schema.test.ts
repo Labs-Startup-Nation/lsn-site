@@ -30,6 +30,26 @@ describe('issueSchema', () => {
     expect(issueSchema.safeParse({ ...base, title: '' }).success).toBe(false);
     expect(issueSchema.safeParse({ ...base, title: null }).success).toBe(false);
   });
+  test('an article may have no key figure (older issues)', () => {
+    const base = load('src/content/issues/2026-10-26.json');
+    const { figure, figureLabel, ...bare } = base.sections[0].articles[0];
+    const issue = { ...base, sections: [{ ...base.sections[0], articles: [bare] }] };
+    const r = issueSchema.safeParse(issue);
+    expect(r.success, JSON.stringify(r.error?.issues)).toBe(true);
+    expect(r.data!.sections[0].articles[0].figure).toBeUndefined();
+  });
+
+  test('a key figure needs its caption, and a caption needs its figure', () => {
+    const base = load('src/content/issues/2026-10-26.json');
+    const article = base.sections[0].articles[0];
+    for (const broken of [{ ...article, figureLabel: undefined }, { ...article, figure: '' }]) {
+      const issue = { ...base, sections: [{ ...base.sections[0], articles: [broken] }] };
+      const r = issueSchema.safeParse(issue);
+      expect(r.success).toBe(false);
+      expect(r.error!.issues[0].message).toBe('Give both the key figure and its caption, or neither');
+    }
+  });
+
   test('accepts a minimal issue', () => {
     const r = issueSchema.safeParse(load('tests/fixtures/issues/2026-01-05.json'));
     expect(r.success, JSON.stringify(r.error?.issues)).toBe(true);
