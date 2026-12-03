@@ -36,7 +36,7 @@ Write `src/content/issues/<date>.json`, where `<date>` is the Monday of the issu
 | `concept` | Tech concept: `name`, `whatItIs`, `thinkOfIt`, `seenThisWeek`, `inPractice` |
 | `number` | Number of the week: `value`, `text`, `label` (optional caption), `source` (`name` + `url`) |
 | `terms[]` | Tech terms: `term`, `definition` |
-| `pdf` | `/pdf/<date>.pdf` |
+| `pdf` | `/pdf/<date>.pdf`, only when the carousel PDF is available; otherwise leave the key out |
 
 The six sections, in order:
 
@@ -53,7 +53,7 @@ Every URL starts with `https://`. Keep typographic apostrophes and dashes as on 
 
 ### Carousel
 
-Copy the carousel PDF to `public/pdf/<date>.pdf`, the same file as the one sent for LinkedIn.
+When the carousel PDF is available (a PDF file published with the web page artifact), copy it to `public/pdf/<date>.pdf` and set `pdf`. Without it, leave `pdf` out: the page simply has no download button.
 
 ### Checks (all must pass before opening the pull request)
 
@@ -67,7 +67,7 @@ npm run build
 
 ### Pull request
 
-- Branch: `claude/tech-watch-<date>`, from `main`, with only the two files above.
+- Branch: `claude/tech-watch-<date>`, from `main`, with only the files above.
 - Commit message: `content: tech watch week of <date>`.
 - Pull request into `main`, titled `Tech watch · week of <date>`. Its description lists the number of items per rubric and the link to the web page artifact. **Never merge it**: the team reviews and merges it.
 - If a file for that date already exists on `main`, do not overwrite it: stop and say so in the final message.
