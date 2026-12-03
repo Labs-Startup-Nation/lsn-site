@@ -1,6 +1,8 @@
 # Publier un numéro de la Tech Watch
 
-Chaque lundi, depuis un formulaire web : **Pages CMS**. Compter 10 minutes une fois le numéro rédigé. Il n'y a ni code, ni Git, ni installation.
+> Normalement, la routine du lundi propose le numéro toute seule ([routine-veille.md](routine-veille.md)). Cette page sert à saisir un numéro à la main ou à corriger un numéro déjà publié.
+
+Depuis un formulaire web : **Pages CMS**. Compter 10 minutes une fois le numéro rédigé. Il n'y a ni code, ni Git, ni installation.
 
 ## 1. Ouvrir Pages CMS
 

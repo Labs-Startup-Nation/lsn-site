@@ -22,7 +22,7 @@ npm run test:e2e   # tests des pages dans un navigateur (Playwright)
 
 ## Publier un numéro de la Tech Watch
 
-Depuis le formulaire de [Pages CMS](https://app.pagescms.org) : voir [docs/publier-un-numero.md](docs/publier-un-numero.md).
+Chaque lundi, la routine de veille propose le numéro dans une pull request, à relire puis fusionner : voir [docs/routine-veille.md](docs/routine-veille.md). Pour saisir ou corriger un numéro à la main, utiliser le formulaire de [Pages CMS](https://app.pagescms.org) : voir [docs/publier-un-numero.md](docs/publier-un-numero.md).
 
 ## Propositions de projet
 
