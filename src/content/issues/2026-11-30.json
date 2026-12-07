@@ -1,0 +1,372 @@
+{
+  "date": "2026-11-30",
+  "week": 49,
+  "title": "AI stocks fall as Nvidia delays its report, AI testing finds weak spots in encryption, AI cited in 28% of US job cuts",
+  "oneLine": "AI stocks fell as Nvidia delayed its quarterly report, Anthropic and OpenAI said AI testing found weaknesses in some encryption, Cognition was valued at $78B, and the EU ban on nudification apps took effect.",
+  "period": "News from 30 November to 6 December 2026 · updated 7 December 2026",
+  "topStories": [
+    {
+      "label": "Market",
+      "title": "AI stocks fall as Nvidia delays its report.",
+      "text": "On 4 December, Nvidia shares fell 7.8% and the Nasdaq 2.4% (AP); the same day, Nvidia told the SEC it would file its quarterly report late after finding “material weaknesses” in its internal controls.",
+      "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+    },
+    {
+      "label": "Security",
+      "title": "AI testing finds weak spots in encryption.",
+      "text": "While testing unreleased models, researchers at Anthropic and OpenAI found weaknesses in some internet cryptography; both are moving their own systems to post-quantum cryptography by the first half of 2027.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+      "label": "Jobs",
+      "title": "AI cited in 28% of US job cuts.",
+      "text": "Challenger, Gray & Christmas counted 75,321 job cuts announced by US employers in November, with AI given as the reason for 20,992; US payrolls were essentially flat (−6,000).",
+      "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · US · 4 December",
+          "title": "AI stocks slide as Nvidia delays its report",
+          "text": "On 4 December, the Nasdaq fell 2.4% and the S&P 500 1.5%, wiping out the week’s gains, as Nvidia lost 7.8% and CoreWeave 12.2% after a Wall Street Journal report that OpenAI is behind its fourth-quarter revenue targets (AP). The same day, Nvidia told the SEC, the US market regulator, that it would delay its quarterly report (10-Q) after identifying “material weaknesses” in its internal controls, saying senior managers had not reported their relationships as company policy requires.",
+          "why": "A material weakness means the checks meant to keep a company’s accounts reliable did not work as required; AP reports Nvidia is also re-evaluating shipments of “controlled products” in Taiwan for compliance with US rules.",
+          "figure": "−7.8%",
+          "figureLabel": "Nvidia shares on 4 December (AP)",
+          "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+          "sources": [
+            {
+              "name": "AP (via AJC, markets)",
+              "url": "https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+            },
+            {
+              "name": "AP (via AJC, Nvidia filing)",
+              "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+            }
+          ]
+        },
+        {
+          "label": "Market · US · 3 December",
+          "title": "Cognition raises $3B at a $78B valuation",
+          "text": "Cognition, maker of the AI coding agent Devin, raised more than $3B at a $78B valuation in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. It says its run-rate revenue (current revenue projected over a full year) grew from nearly $900M to more than $1.4B since its September round.",
+          "why": "TechCrunch put that September round at a $48B valuation, so the value investors give Cognition rose by more than 60% in about three months; the company says about 20% of Devin sessions now involve security work.",
+          "figure": "$78B",
+          "figureLabel": "Valuation after the round",
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "sources": [
+            {
+              "name": "Cognition (announcement)",
+              "url": "https://cognition.com/blog/cognition-at-78b"
+            },
+            {
+              "name": "TechCrunch (September round)",
+              "url": "https://techcrunch.com/?p=3161658"
+            }
+          ]
+        },
+        {
+          "label": "Market · France · 4 December",
+          "title": "French startups raise €160.4M, led by Quandela",
+          "text": "Maddyness counted 9 funding rounds by French startups for €160.4M, an average of €17.8M each. Quandela raised €130M to build photonic quantum computers (which compute with particles of light), including tripling its Paris-Saclay chip production line and opening a cleanroom in Munich.",
+          "why": "Quandela alone took about 81% of the week’s total, which was six times the previous week’s €26.65M; it targets error-corrected prototypes by 2028 and fault-tolerant machines by 2029.",
+          "figure": "€160.4M",
+          "figureLabel": "Raised by 9 French startups",
+          "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/",
+          "sources": [
+            {
+              "name": "Maddyness (MaddyMoney)",
+              "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/"
+            },
+            {
+              "name": "Quandela (press release)",
+              "url": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · US · 3–4 December",
+          "title": "AI cited in 28% of US job cuts",
+          "text": "Challenger, Gray & Christmas counted 75,321 job cuts announced by US employers in November, up 71% from October, and AI was given as the reason for 20,992 of them. Official figures released on 4 December showed US payrolls essentially flat in November (−6,000 jobs), with unemployment at 4.0%.",
+          "why": "From January to November, AI was cited for 142,393 announced cuts, about 21% of the total; tech companies announced 6,949 cuts in November, 44% fewer than a year earlier.",
+          "figure": "28%",
+          "figureLabel": "Of November cuts attributed to AI",
+          "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
+          "sources": [
+            {
+              "name": "Challenger, Gray & Christmas",
+              "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+            },
+            {
+              "name": "US Bureau of Labor Statistics",
+              "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · France · recent study",
+          "title": "Work-study jobs fall 4.2% in a year",
+          "text": "Insee counted 42,100 fewer work-study (alternance) jobs in France in the third quarter of 2026 than a year earlier, a 4.2% drop, and 2.4% fewer than in the previous quarter. Partly because of this, private-sector employment of 15–29 year olds fell 1.3% in a year, while employees aged 55 and over rose 2.2%.",
+          "why": "Work-study contracts are a common way for students to get a first job; overall, salaried employment was stable over the quarter but down 0.3% in a year (Insee, published 27 November).",
+          "figure": "−4.2%",
+          "figureLabel": "Work-study jobs, Q3 2026 vs a year earlier",
+          "url": "https://insee.fr/fr/statistiques/9164251",
+          "sources": [
+            {
+              "name": "Insee, Informations rapides",
+              "url": "https://insee.fr/fr/statistiques/9164251"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "articles": [
+        {
+          "label": "AI tools · Global · 1 December",
+          "title": "Amazon releases Ergo, its first open-weight model",
+          "text": "Ergo can be downloaded free from Hugging Face or used on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens; it has 1.1 trillion parameters and a 1-million-token context window. It is built for coding agents and long tasks, and works in tools such as Claude Code, OpenAI Codex and Amazon’s Kiro.",
+          "why": "Open weights let a company run the model on its own servers so its prompts and data stay in-house, a point Amazon stressed (TechCrunch); Amazon says Ergo ranks first among US open-weight models on seven coding tests, on a product page that gives no scores.",
+          "figure": "$1 / $3",
+          "figureLabel": "Bedrock price per million tokens, in / out",
+          "url": "https://aws.amazon.com/ergo",
+          "sources": [
+            {
+              "name": "AWS (Ergo product page)",
+              "url": "https://aws.amazon.com/ergo"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 2 December",
+          "title": "ChatGPT’s dots assistants reach Plus and Europe",
+          "text": "Dots, ChatGPT’s assistants that take on ongoing tasks such as watching bills for price increases, tracking follow-ups or drafting messages, are now open to Plus users worldwide and to Pro and Business plans, including in the EEA, the UK and Switzerland. A dot asks for approval before important actions such as a purchase or sending an email.",
+          "why": "OpenAI does not mention the Free or Go plans; on Enterprise, dots are switched on by default and free until 13 January, with billing from 14 January.",
+          "figure": "14 Jan",
+          "figureLabel": "Enterprise billing for dots begins",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "sources": [
+            {
+              "name": "OpenAI (announcement)",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+            }
+          ]
+        }
+      ],
+      "note": "No price changes announced this week by Lovable, Cursor or v0. Lovable now pauses Pro and Business users in Build mode when a message may use up their credits before the monthly refill, and lets them choose to continue; the week’s top Product Hunt launch was hiCreator, which turns a product link into an influencer campaign."
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global · 2–5 December",
+          "title": "AI testing finds weak spots in encryption",
+          "text": "Anthropic and OpenAI said on 5 December that, while testing unreleased models, their researchers separately found weaknesses in the maths behind some of the cryptography that protects the internet; they reported them to the US government and say they are not an immediate threat to the public. On 2 December, nine companies including Apple, Google, Microsoft and Cloudflare backed US guidance to speed up the move to post-quantum cryptography (encryption designed to resist future quantum computers).",
+          "why": "The two labs moved their own migration forward to the first half of 2027 and say NIST’s post-quantum standards are not affected; Cloudflare moved its target from 2029 to 2027 and says 73% of browser connections to it are already post-quantum encrypted.",
+          "figure": "H1 2027",
+          "figureLabel": "Anthropic and OpenAI’s new migration target",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "sources": [
+            {
+              "name": "OpenAI and Anthropic (joint statement)",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "name": "Joint statement on post-quantum cryptography",
+              "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+            },
+            {
+              "name": "Cloudflare Blog",
+              "url": "https://blog.cloudflare.com/project-quantum-leap/"
+            },
+            {
+              "name": "AP (via ITV News)",
+              "url": "https://www.itv.com/news/2026-12-03/openai-anthropic-and-google-back-us-push-to-tighten-digital-security-standards"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 2 December",
+          "title": "GitHub Actions blocks a risky trigger by default",
+          "text": "Since 2 December, GitHub Actions (GitHub’s built-in automation) blocks workflows triggered by pull_request_target by default in affected public repositories on Free, Team and Enterprise Cloud plans, unless an event policy explicitly allows it. These workflows run with the main repository’s secrets, so running code from an outside contributor’s fork could leak those secrets or compromise the build pipeline.",
+          "why": "Automations that rely on this trigger in public projects may stop until owners switch to the safer pull_request event or allow specific workflow files; private and internal repositories are not affected.",
+          "figure": "2 Dec",
+          "figureLabel": "Block on by default",
+          "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 1 December",
+          "title": "Supabase Storage can now keep file versions",
+          "text": "Supabase Storage, where apps keep files such as images or documents, can now keep the previous version of a file when it is overwritten or deleted so it can be restored, and delete old versions automatically after a set number of days. The feature is in public alpha, can be turned on for each bucket in any project, and kept versions count toward storage usage.",
+          "why": "A file overwritten by mistake, for instance by a bug, can be recovered, but only for changes made after versioning is switched on.",
+          "figure": "Alpha",
+          "figureLabel": "Per bucket, in any project",
+          "url": "https://supabase.com/changelog/object-versioning-lifecycle-policies",
+          "sources": [
+            {
+              "name": "Supabase Changelog",
+              "url": "https://supabase.com/changelog/object-versioning-lifecycle-policies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris · Grand Palais · 3–4 December",
+          "title": "Paris hosts the Adopt AI summit",
+          "text": "The second Adopt AI summit, on how companies put AI to work, took place at the Grand Palais on 3 and 4 December, with sessions on costs, technological sovereignty and the transformation of jobs. Emmanuel Macron spoke on 3 December and met students taking part in a national hackathon on disinformation and democratic sovereignty.",
+          "why": "Le Monde Informatique reports that Macron warned companies against replacing the hiring of young graduates with generative AI; organisers aimed for more than 20,000 participants and 250 exhibitors.",
+          "figure": "20,000+",
+          "figureLabel": "Participants targeted by organisers",
+          "url": "https://lemondeinformatique.fr/donnees-ia/adopt-ai-2026-l-industrialisation-de-l-ia-a-l-epreuve-des-couts-et-de-la-souverainete",
+          "sources": [
+            {
+              "name": "Élysée",
+              "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/03/adopt-ai-summit"
+            },
+            {
+              "name": "Le Monde Informatique",
+              "url": "https://lemondeinformatique.fr/donnees-ia/adopt-ai-2026-l-industrialisation-de-l-ia-a-l-epreuve-des-couts-et-de-la-souverainete"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · EU · 2 December",
+          "title": "EU ban on nudification apps takes effect",
+          "text": "Since 2 December, the AI Act bans AI systems that generate non-consensual sexual or intimate images of people, such as “nudification” apps, or child sexual abuse material from being sold or used in the EU; fines can reach €35M or 7% of global annual turnover. The same day, the Commission asked Google Play, Apple’s App Store, Google Search and Meta, under the Digital Services Act, about the spread of these apps on their services and what they do to limit it.",
+          "why": "National authorities and the EU’s AI Office enforce the ban, and people can file complaints or go to court; the Commission’s draft guidelines on it are open for comments until 8 January 2027.",
+          "figure": "7%",
+          "figureLabel": "Maximum fine, share of global turnover",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "sources": [
+            {
+              "name": "European Commission",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "14 Dec.",
+      "title": "GitHub Copilot model removals",
+      "url": "https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
+      "text": "Six older models, including Claude Fable 5 and Gemini 4 Argon, leave Copilot."
+    },
+    {
+      "date": "30 Dec.",
+      "title": "Copilot code review billing change",
+      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+      "text": "Where no choice is saved, reviews by licensed members are billed to the organisation."
+    },
+    {
+      "date": "5 Jan.",
+      "title": "GitHub organisation limits",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "text": "New soft and hard caps, such as 25,000 and 50,000 users per organisation."
+    },
+    {
+      "date": "8 Jan.",
+      "title": "EU nudification ban guidelines",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "text": "Last day to comment on the Commission’s draft guidelines."
+    },
+    {
+      "date": "8 Jan.",
+      "title": "US jobs report for December",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "text": "Also includes annual revisions to household survey data."
+    },
+    {
+      "date": "14 Jan.",
+      "title": "Billing for dots on ChatGPT Enterprise",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "text": "The free period for Enterprise ends on 13 January."
+    }
+  ],
+  "concept": {
+    "name": "Encryption",
+    "whatItIs": "Scrambling data with a mathematical key so that only someone holding the right key can read it. Websites use it, shown by the HTTPS padlock, to protect passwords, payments and messages between your browser and a server.",
+    "thinkOfIt": "A padlocked box: anyone can carry it, but only the person with the key can open it. Post-quantum cryptography swaps in locks designed to resist future quantum computers.",
+    "seenThisWeek": "Anthropic and OpenAI said testing of unreleased models found weaknesses in the maths behind some encryption; nine tech companies backed US guidance to speed up the move to post-quantum cryptography, and Cloudflare moved its own deadline from 2029 to 2027.",
+    "inPractice": "Hosts such as Vercel, Netlify or Cloudflare set up HTTPS for a site’s domain; data stored in a database can also be encrypted (“encryption at rest”), and secrets such as API keys are protected only as long as they are not exposed, for example in code pushed to a public repository."
+  },
+  "number": {
+    "value": "28%",
+    "label": "Challenger · November 2026",
+    "text": "Share of the 75,321 job cuts announced by US employers in November for which AI was given as the reason, according to Challenger, Gray & Christmas.",
+    "source": {
+      "name": "Challenger, Gray & Christmas",
+      "url": "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/"
+    }
+  },
+  "terms": [
+    {
+      "term": "Open-weight model",
+      "definition": "An AI model whose trained settings (“weights”) can be downloaded and run on your own servers, not only reached through a company’s API. Its licence still sets the conditions of use."
+    },
+    {
+      "term": "Parameter",
+      "definition": "One of the numbers a model adjusts during training; their count is a rough measure of a model’s size. Amazon’s Ergo has 1.1 trillion."
+    },
+    {
+      "term": "Context window",
+      "definition": "How much text a model can take into account at once, counted in tokens. Ergo’s holds 1 million tokens."
+    },
+    {
+      "term": "Fork",
+      "definition": "A personal copy of someone else’s repository, often used to propose changes to it. Code coming from a fork is treated as untrusted."
+    },
+    {
+      "term": "Bucket",
+      "definition": "A container for files in cloud storage, such as Supabase Storage or Amazon S3, with its own access and versioning settings."
+    },
+    {
+      "term": "10-Q",
+      "definition": "The quarterly financial report that US-listed companies file with the SEC, the US market regulator. Nvidia said it would file its latest one late."
+    }
+  ]
+}
