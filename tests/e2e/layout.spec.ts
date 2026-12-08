@@ -41,6 +41,19 @@ test('meta tags', async ({ page }) => {
   await expect(page).toHaveTitle('About · LSN');
 });
 
+test('home screen icons for iOS and Android', async ({ page, request }) => {
+  await page.goto('/en/');
+  await expect(page.locator('link[rel="apple-touch-icon"]')).toHaveAttribute('href', '/apple-touch-icon.png');
+  await expect(page.locator('link[rel="manifest"]')).toHaveAttribute('href', '/site.webmanifest');
+  const manifest = await (await request.get('/site.webmanifest')).json();
+  const srcs = manifest.icons.map((i: { src: string }) => i.src);
+  for (const src of ['/apple-touch-icon.png', ...srcs]) {
+    const res = await request.get(src);
+    expect(res.status(), src).toBe(200);
+    expect(res.headers()['content-type'], src).toContain('image/png');
+  }
+});
+
 test('footer links', async ({ page }) => {
   await page.goto('/en/');
   const footer = page.getByRole('contentinfo');

@@ -25,6 +25,8 @@ const onVercel = Boolean(process.env.VERCEL);
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="canonical" href={abs(pathname)} />
     {LANGS.map((l) => <link rel="alternate" hreflang={l} href={abs(swapLang(pathname, l))} />)}
     <link rel="alternate" hreflang="x-default" href={abs(swapLang(pathname, 'en'))} />
