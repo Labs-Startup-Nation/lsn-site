@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-07",
+  "week": 50,
+  "title": "Broadcom’s AI chip revenue jumps 245%, OpenAI releases GPT-6.3 Astra, AWS and Azure become EU gatekeepers",
+  "oneLine": "Broadcom’s AI chip revenue grew 245% in a year, OpenAI released GPT-6.3 Astra, Brussels named AWS and Azure the first cloud gatekeepers, and Microsoft warned of critical .NET flaws already under attack.",
+  "period": "News from 7 to 13 December 2026 · updated 14 December 2026",
+  "topStories": [
+    {
+      "label": "Market",
+      "title": "Broadcom’s AI chip revenue jumps 245%.",
+      "text": "On 9 December, the chipmaker reported $35.4B in quarterly revenue, up 97% in a year, including $22.3B from AI chips, and forecast about $38.7B for the next quarter.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    },
+    {
+      "label": "AI tools",
+      "title": "OpenAI releases GPT-6.3 Astra.",
+      "text": "On 11 December, OpenAI’s new top model added direct sound and video understanding and a persistent mode for long tasks, at an unchanged API price; GitHub added it to Copilot the same day.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "label": "Rules",
+      "title": "AWS and Azure become EU gatekeepers.",
+      "text": "On 8 December, the European Commission placed Amazon’s and Microsoft’s cloud services under the Digital Markets Act, giving them six months to comply; AWS plans to challenge the decision.",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · US · 9 December",
+          "title": "Broadcom’s AI chip revenue jumps 245%",
+          "text": "Chipmaker Broadcom reported $35.4B in revenue for its fourth fiscal quarter, up 97% in a year, of which $22.3B came from AI chips (AI semiconductor revenue), up 245%. It expects about $38.7B in revenue next quarter, including $26.0B from AI chips, and raised its quarterly dividend (the cash paid to shareholders) to $0.72 a share.",
+          "why": "The forecast for next quarter would be double the revenue of the same quarter a year earlier, and revenue for the full fiscal year reached $106.5B, up 67%.",
+          "figure": "+245%",
+          "figureLabel": "AI chip revenue in one year",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "sources": [
+            {
+              "name": "Broadcom press release (SEC filing)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+            }
+          ]
+        },
+        {
+          "label": "Market · Global · 9 December",
+          "title": "Samsung buys cooling maker Modexus for $14.5B",
+          "text": "Samsung Electronics agreed to buy all of Modexus Solutions, a US maker of air and liquid cooling systems whose customers are mainly large North American data centre operators, for an equity value of about $14.5B. Both boards approved the deal, which still needs Modexus shareholders and regulators and is expected to close in mid-2027.",
+          "why": "Cooling has become part of the AI data centre race: AP calls it the largest overseas acquisition ever by a South Korean company, and Samsung’s shares fell 2.8% after the announcement.",
+          "figure": "$14.5B",
+          "figureLabel": "Equity value of the deal",
+          "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+          "sources": [
+            {
+              "name": "Samsung Newsroom",
+              "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+            },
+            {
+              "name": "AP (via Fast Company)",
+              "url": "https://fastcompany.com/91655504/w_32"
+            }
+          ]
+        },
+        {
+          "label": "Market · France · 11 December",
+          "title": "French startups raise €54.4M in a week",
+          "text": "Maddyness counted 9 funding rounds by French startups for €54.4M, an average of about €6M per deal, after €160M the week before. The largest were Quobly (€25.0M, an extension of its Series A, a startup’s first large round after its seed) and Dotfile (€11.1M), which uses AI agents to automate customer checks and compliance for financial institutions.",
+          "why": "Four AI-based startups raised €24M of the total; Maddyness only counts equity rounds (sales of shares) by startups under 10 years old with their headquarters in France.",
+          "figure": "€54.4M",
+          "figureLabel": "Raised by 9 French startups",
+          "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/",
+          "sources": [
+            {
+              "name": "Maddyness (MaddyMoney)",
+              "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · Global · 9 December",
+          "title": "Spotify cuts about 400 jobs",
+          "text": "Spotify is cutting about 5% of its workforce, roughly 400 people, and has proposed changes in some countries that could affect around 250 more roles in 2027. Reuters reports it will close its Netherlands office and reduce its engineering footprint in Germany.",
+          "why": "The co-CEOs call the business “strong” and say the music industry is going through “its biggest shift since piracy and the move to mobile”; Fast Company notes revenue was up 16% in a year in the latest results.",
+          "figure": "5%",
+          "figureLabel": "Share of the workforce cut",
+          "url": "https://www.khaleejtimes.com/spotify-cuts-5-of-jobs-as-it-reshapes-operations-for-ai-era",
+          "sources": [
+            {
+              "name": "Reuters (via Khaleej Times)",
+              "url": "https://www.khaleejtimes.com/spotify-cuts-5-of-jobs-as-it-reshapes-operations-for-ai-era"
+            },
+            {
+              "name": "Fast Company",
+              "url": "https://fastcompany.com/91655434/w_32"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · US · recent study",
+          "title": "Fewer software job ads for beginners",
+          "text": "A Girls Who Code and Burning Glass Institute report finds that the share of US software developer job ads asking for two years of experience or less fell from 19.3% in early 2022 to 14.1% in early 2026. The number of entry-level postings has fallen nearly 30% since the launch of ChatGPT.",
+          "why": "Total software developer employment has kept growing since 2023, the report says: what shrinks is the share of openings for beginners, while median advertised pay for senior developers rose 26% to $173,000.",
+          "figure": "14.1%",
+          "figureLabel": "Ads open to 0–2 years of experience",
+          "url": "https://assets.girlswhocode.com/craft-prod/images/Computer-Science-Still-Matters-GWC-Burning-Glass-Institute.pdf",
+          "sources": [
+            {
+              "name": "Girls Who Code and Burning Glass Institute (report)",
+              "url": "https://assets.girlswhocode.com/craft-prod/images/Computer-Science-Still-Matters-GWC-Burning-Glass-Institute.pdf"
+            },
+            {
+              "name": "Fast Company",
+              "url": "https://fastcompany.com/91654537/is-there-still-a-place-for-women-in-computer-science"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "articles": [
+        {
+          "label": "AI tools · Global · 11 December",
+          "title": "OpenAI releases GPT-6.3 Astra",
+          "text": "OpenAI’s new top model can take in sound and video directly, and a new persistent mode in Codex and the API lets it work on its own for hours, sometimes more than a day. It is available to Plus, Pro, Business, Edu and Enterprise users, with three times GPT-6.2 Astra’s usage on Plus, Pro and Business, at an unchanged API price of $8 per million input tokens and $40 per million output tokens.",
+          "why": "On Terminal-Bench 4.1, a coding test, OpenAI reports 67.3% against 65.8% for Claude Fable 5.2, at one-tenth of its cost per task, while Fable 5.2 scores higher on two other tests; GitHub added the model to Copilot Pro+, Max, Business and Enterprise the same day.",
+          "figure": "$8 / $40",
+          "figureLabel": "API price per million tokens, in / out",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "sources": [
+            {
+              "name": "OpenAI (announcement)",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            },
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 10 December",
+          "title": "Claude Duet opens widely, Europe excluded",
+          "text": "Claude Duet is Anthropic’s proactive agent: it sends a morning brief from your connected apps, watches them during the day and handles tasks on a virtual computer with its own browser, asking before important actions such as sending email. Out of research preview since 10 December, it is included in Pro, Max, Ultra and Team plans with no waitlist, in more than 150 countries.",
+          "why": "It is not yet available in the EEA (the EU plus Iceland, Liechtenstein and Norway), the UK or Switzerland, where Anthropic says it is working to launch next; its background checks count toward the same usage limits as the rest of Claude.",
+          "figure": "150+",
+          "figureLabel": "Countries where Duet is available",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "sources": [
+            {
+              "name": "Claude (announcement)",
+              "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+            },
+            {
+              "name": "Claude Blog",
+              "url": "https://claude.com/blog/claude-duet"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 8 December",
+          "title": "Google’s Nano Banana 3 edits images in layers",
+          "text": "Google’s new image model can split a picture into separate background, object and text layers, edit one object without touching the rest, make images with transparent backgrounds and recolour objects by hex code. It is available to everyone in the Gemini app and Google Search (18+ in some products), and to developers through the paid tier of the Gemini API.",
+          "why": "Editing by layers and transparent backgrounds, usually done in design software, become available in a free chat app; AI Pro and Ultra subscribers also get it in Google Docs, Slides and Drive.",
+          "figure": "8K",
+          "figureLabel": "Maximum upscaled resolution",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "sources": [
+            {
+              "name": "Google Blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 11 December",
+          "title": "Vibe-coding app Anything closes its editor",
+          "text": "Anything, an AI app builder that TechCrunch says was valued at $100M a year ago, turned off its editor on 11 December, so existing apps can no longer be updated; hosted apps go offline on 4 January 2027 and projects not exported are deleted after 4 March. Anything recommends moving to Replit, which added an import option for Anything projects on 11 December.",
+          "why": "An app built on a no-code platform depends on that platform staying open: users have until 4 January to move their app, database and domain elsewhere before it goes offline.",
+          "figure": "4 Jan",
+          "figureLabel": "Hosted Anything apps go offline",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "sources": [
+            {
+              "name": "Replit Docs (updates)",
+              "url": "https://docs.replit.com/updates"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+            }
+          ]
+        }
+      ],
+      "note": "No price changes were announced this week in the Replit and v0 changelogs. Replit made Microsoft Work IQ, which brings Microsoft 365 data into its chats, generally available on paid and Enterprise plans."
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global · 8–11 December",
+          "title": "Critical .NET web server flaws under attack",
+          "text": "Microsoft is tracking active exploitation of two critical flaws: one in ASP.NET, the .NET Framework technology behind many websites on Windows servers, including Exchange and SharePoint, lets an attacker run code without logging in; the other, in IIS, Windows’ web server, can allow attackers to bypass authentication. Fixes shipped on 8 and 10 December, and Microsoft says attackers used ARTEX, an AI-driven attack framework, in many of the ASP.NET attacks.",
+          "why": "Installing the fix does not remove an attacker already inside: Microsoft says a reboot is required and stolen ASP.NET machine keys must be replaced; OpenAI says it used Codex to help coordinate the response with Microsoft and researchers.",
+          "figure": "2",
+          "figureLabel": "Critical flaws actively exploited",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+          "sources": [
+            {
+              "name": "Microsoft Security Blog",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+            },
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/vulnerability-response-with-ai/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 11 December",
+          "title": "Vercel will require two-factor login for all",
+          "text": "From 20 January 2027, every Vercel account must use two-factor authentication (2FA) with an authenticator app to keep using the dashboard, the command line (CLI) or the API. Enterprise teams get the requirement first, in stages, and team owners can already see which members lack 2FA and require it.",
+          "why": "A password alone will no longer open an account that deploys live apps; Vercel says personal access tokens used in CI/CD (automated testing and deployment) should belong to accounts with an authenticator app enabled.",
+          "figure": "20 Jan",
+          "figureLabel": "2FA required on every account",
+          "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+          "sources": [
+            {
+              "name": "Vercel Changelog",
+              "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 10 December",
+          "title": "Supabase CLI v3 lets AI agents debug",
+          "text": "Version 3 of Supabase’s command-line tool (CLI) lets an AI coding agent read a project’s logs as filterable data, run read-only database queries and follow one request across services through a shared request ID. Commands now target the local copy of a project by default, and changing a hosted project needs the --remote flag and a confirmation whose default answer is No.",
+          "why": "The release has breaking changes (changes that can stop existing setups from working): CI pipelines fail unless commands that change a remote project add --yes, and Supabase asks users to read its migration guide before upgrading.",
+          "figure": "v3",
+          "figureLabel": "Comes with breaking changes",
+          "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging",
+          "sources": [
+            {
+              "name": "Supabase Blog",
+              "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris · STATION F · 9 December",
+          "title": "Nvidia joins STATION F’s F/ai programme",
+          "text": "Nvidia is becoming a partner of F/ai, STATION F’s three-month programme for AI startups, and adds a physical AI track (robotics and similar fields) of about 10 extra startups per cohort, bringing each batch to about 30. Startups get Nvidia computing power, mentoring and go-to-market training, and join its Nvidia Inception programme.",
+          "why": "Access is by recommendation only and the stated goal is €1M in revenue within six months; Maddyness reports that the second cohort raised €89M and that four of its startups passed €1M in revenue within three months.",
+          "figure": "30",
+          "figureLabel": "Startups per cohort, up from 20",
+          "url": "https://www.maddyness.com/2026/12/09/pourquoi-nvidia-integre-le-programme-phare-de-station-f-dedie-a-lia/",
+          "sources": [
+            {
+              "name": "Maddyness",
+              "url": "https://www.maddyness.com/2026/12/09/pourquoi-nvidia-integre-le-programme-phare-de-station-f-dedie-a-lia/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · EU · 8 December",
+          "title": "AWS and Azure become EU gatekeepers",
+          "text": "The European Commission designated Amazon Web Services and Microsoft Azure as the first cloud “gatekeepers” under the Digital Markets Act (DMA), the EU law that sets extra rules for dominant digital platforms. They have six months to comply; Le Monde Informatique says the aim is to make it easier for customers to leave a provider or use several, by limiting excessive exit penalties and data obstacles.",
+          "why": "Switching cloud provider could become easier for businesses in the EU, though Le Monde Informatique notes that apps will not move automatically; AWS plans to challenge the decision in EU courts, and Microsoft criticises the exclusion of Google Cloud.",
+          "figure": "6 months",
+          "figureLabel": "To comply with the DMA",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+          "sources": [
+            {
+              "name": "European Commission (DMA)",
+              "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+            },
+            {
+              "name": "Le Monde Informatique",
+              "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "24 Dec.",
+      "title": "Mistral hackathon: applications close",
+      "url": "https://luma.com/mistral-jqs5",
+      "text": "For M1/M2 students and young graduates; the hackathon takes place in Paris on 16 January."
+    },
+    {
+      "date": "2 Jan.",
+      "title": "Cloudflare’s 1.1.1.1 leaves Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "text": "Its public DNS resolver stops answering in Belgium after a court order; Cloudflare has appealed."
+    },
+    {
+      "date": "4 Jan.",
+      "title": "Anything hosting ends",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "text": "Apps built on the platform go offline; projects can still be exported until 4 March."
+    },
+    {
+      "date": "6–9 Jan.",
+      "title": "CES 2027, Las Vegas",
+      "url": "https://www.ces.tech/",
+      "text": "The annual consumer technology show run by the Consumer Technology Association."
+    },
+    {
+      "date": "16 Jan.",
+      "title": "Applied AI Hackathon by Mistral, Paris",
+      "url": "https://luma.com/mistral-jqs5",
+      "text": "Standout participants are invited to interview for an Applied AI internship at Mistral."
+    },
+    {
+      "date": "20 Jan.",
+      "title": "Vercel 2FA deadline",
+      "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "text": "Every account needs an authenticator app to keep using the dashboard, CLI and API."
+    }
+  ],
+  "concept": {
+    "name": "Authentication",
+    "whatItIs": "Proving who you are to a service before it lets you in, usually with a password. Two-factor authentication (2FA) adds a second proof, such as a code from an app on your phone; authorisation, a different step, then decides what you are allowed to do.",
+    "thinkOfIt": "Showing your student card at the library entrance, then being allowed into the reading rooms but not the staff office. 2FA is the guard also asking for a code sent to your phone.",
+    "seenThisWeek": "Vercel will require 2FA on every account from 20 January 2027, and one of the IIS flaws Microsoft patched on 10 December can let attackers bypass authentication on some servers.",
+    "inPractice": "Apps made with vibe-coding tools often handle sign-in through a service such as Supabase Auth or Firebase Authentication. On your own GitHub, Vercel or Supabase accounts, 2FA usually means scanning a QR code with an authenticator app; access tokens used by scripts skip that second step, which is why they must stay secret."
+  },
+  "number": {
+    "value": "245%",
+    "text": "Growth in one year of Broadcom’s AI chip revenue, to $22.3B in its fourth fiscal quarter, against 97% for its total revenue. $26.0B of AI chip revenue is expected next quarter.",
+    "label": "Broadcom · 9 December",
+    "source": {
+      "name": "Broadcom (SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    }
+  },
+  "terms": [
+    {
+      "term": "Remote code execution",
+      "definition": "A flaw that lets an attacker run their own commands on someone else’s server from a distance, often shortened to RCE. It is among the most serious kinds of security bugs."
+    },
+    {
+      "term": "Out-of-band update",
+      "definition": "A security fix released outside a company’s usual update schedule because the flaw is too urgent to wait, as Microsoft did for IIS on 10 December."
+    },
+    {
+      "term": "Gatekeeper",
+      "definition": "Under the EU’s Digital Markets Act, a very large platform that stands between businesses and their users and must follow extra competition rules."
+    },
+    {
+      "term": "Multicloud",
+      "definition": "Using several cloud providers at once, for example one for hosting and another for AI models, instead of relying on a single one."
+    },
+    {
+      "term": "Research preview",
+      "definition": "An early, experimental release that a company opens to some users to learn from their feedback, before offering it as a regular product."
+    },
+    {
+      "term": "Hosting",
+      "definition": "Running an app or website on servers so it stays online and reachable. When a host shuts down, as Anything’s will on 4 January, the apps it serves go offline."
+    }
+  ]
+}
