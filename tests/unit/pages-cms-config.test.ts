@@ -160,7 +160,7 @@ describe('.pages.yml — Tech Watch issues', () => {
 describe('.pages.yml — projects', () => {
   const projectSchema = z.object({
     name: z.string(), kind: z.enum(['hackathon', 'proposed', 'side']), date: z.string(),
-    pitch: z.string(), team: z.array(z.string()), tools: z.array(z.string()), url: z.string().optional(),
+    pitch: z.string(), pitchFr: z.string().optional(), team: z.array(z.string()), tools: z.array(z.string()), url: z.string().optional(),
   });
 
   test('fields mirror the projects collection', () => {

@@ -18,9 +18,11 @@ test('home in French', async ({ page }) => {
   await expect(page.getByRole('link', { name: 'Proposer un projet' }).first()).toBeVisible();
 });
 
-test('projects: empty state and hackathon format', async ({ page }) => {
+test('projects: published projects and hackathon format', async ({ page }) => {
   await page.goto('/en/projects');
-  await expect(page.getByText('No projects published yet')).toBeVisible();
+  await expect(page.getByText('No projects published yet')).toHaveCount(0);
+  await expect(page.getByRole('heading', { level: 3, name: /Épinard/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Try it' }).first()).toHaveAttribute('href', 'https://matcha-map-zeta.vercel.app');
   await expect(page.locator('.fact strong')).toHaveText(['1 day', '~5', '€0', 'Free', 'Jury']);
 });
 

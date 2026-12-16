@@ -214,7 +214,8 @@ content:
         required: true
         options:
           format: yyyy-MM-dd
-      - { name: pitch, label: Présentation en une phrase, type: text, required: true }
+      - { name: pitch, label: Présentation en une phrase (anglais), type: text, required: true }
+      - { name: pitchFr, label: Présentation en une phrase (français), type: text, description: Facultatif. Sans elle, la page française affiche la version anglaise. }
       - { name: team, label: Équipe, type: string, list: true }
       - { name: tools, label: Outils, type: string, list: true }
       - name: url

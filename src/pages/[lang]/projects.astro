@@ -39,7 +39,7 @@ const ghosts = (['projects.g1', 'projects.g2', 'projects.g3'] as const).map((k) 
             <article class="project">
               <Label>{t(lang, `projects.kind.${data.kind}`)} · {formatIssueDate(data.date, 'short', lang)}</Label>
               <h3>{data.name}</h3>
-              <p>{data.pitch}</p>
+              <p>{lang === 'fr' && data.pitchFr ? data.pitchFr : data.pitch}</p>
               <p class="meta">{data.team.join(', ')} · {data.tools.join(', ')}</p>
               {data.url && <a href={data.url}>{t(lang, 'projects.try')}</a>}
             </article>

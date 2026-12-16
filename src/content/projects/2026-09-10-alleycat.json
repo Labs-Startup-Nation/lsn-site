@@ -1,0 +1,9 @@
+{
+  "name": "alleycat",
+  "kind": "side",
+  "date": "2026-09-10",
+  "pitch": "A prototype to run alleycat bike races without volunteers at the checkpoints: riders' phones validate each checkpoint by GPS, and the leaderboard updates live. Web and mobile apps share one API.",
+  "pitchFr": "Un prototype pour organiser des courses alleycat sans bénévoles aux checkpoints : le téléphone des coureurs valide chaque checkpoint par GPS, et le classement se met à jour en direct. L'app web et l'app mobile partagent la même API.",
+  "team": ["Enzo Beguin"],
+  "tools": ["React", "React Native (Expo)", "Node.js", "Express", "SQLite", "Claude Code"]
+}

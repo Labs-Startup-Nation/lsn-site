@@ -1,0 +1,10 @@
+{
+  "name": "Épinard",
+  "kind": "side",
+  "date": "2026-10-18",
+  "pitch": "A web app to find the best matcha nearby: price, matcha colour, milk options, distance and opening hours, with places, photos and reviews added by the community and checked by moderators.",
+  "pitchFr": "Une webapp pour trouver le meilleur matcha autour de soi : prix, couleur du matcha, laits proposés, distance et horaires, avec des lieux, photos et avis ajoutés par la communauté et validés en modération.",
+  "team": ["Enzo Beguin"],
+  "tools": ["React", "TypeScript", "Supabase", "Leaflet", "Vercel", "Claude Code"],
+  "url": "https://matcha-map-zeta.vercel.app"
+}
