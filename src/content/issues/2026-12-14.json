@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-14",
+  "week": 51,
+  "title": "Micron’s quarterly revenue jumps 366%, EU fines TikTok €1.91B over addictive design, Mistral releases two open-weight models",
+  "oneLine": "Micron’s quarterly revenue grew 366% in a year, the EU fined TikTok €1.91B over addictive design, Mistral released two open-weight models, and Node.js fixed a critical flaw in JSON.parse.",
+  "period": "News from 14 to 20 December 2026 · updated 21 December 2026",
+  "topStories": [
+    {
+      "label": "Market",
+      "title": "Micron’s quarterly revenue jumps 366%.",
+      "text": "On 17 December, the memory chipmaker reported record revenue of $63.6B for its fiscal first quarter and forecast $68B for the next one, citing AI demand and higher memory prices.",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+    },
+    {
+      "label": "Rules",
+      "title": "EU fines TikTok €1.91B over addictive design.",
+      "text": "On 17 December, the Commission found TikTok breached the Digital Services Act by neglecting the harm of features such as infinite scroll and autoplay, especially for minors; TikTok says it will appeal.",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+    },
+    {
+      "label": "AI tools",
+      "title": "Mistral releases two open-weight models.",
+      "text": "On 17 December, the Paris AI company released Mistral 5 Flash and Mistral 5 Nano in preview, developed with Nvidia, with downloadable weights and API prices from $0.105 per million input tokens.",
+      "url": "https://mistral.ai/fr/news/mistral-5/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · US · 17 December",
+          "title": "Micron’s quarterly revenue jumps 366%",
+          "text": "The US memory chipmaker reported record revenue of $63.6B for its fiscal first quarter, against $13.6B a year earlier, and a net profit of $47.2B. It forecasts $68B for the next quarter, give or take $1.5B, and says its HBM (the high-speed memory placed next to AI chips) is sold out for 2027.",
+          "why": "Micron credits AI demand and tight supply: its DRAM prices rose about 10% and its NAND (flash storage) prices a little over 20% in the quarter, for a gross margin (the share of sales left after production costs) of 87%.",
+          "figure": "$63.6B",
+          "figureLabel": "Quarterly revenue, up 366% in a year",
+          "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/",
+          "sources": [
+            {
+              "name": "Micron Investor Relations",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/"
+            },
+            {
+              "name": "Micron prepared remarks",
+              "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+            }
+          ]
+        },
+        {
+          "label": "Market · France / US · 16 December",
+          "title": "AppLovin offers $1.5B for Criteo",
+          "text": "US ad-tech company AppLovin made a binding offer of $27.50 per share in cash for Criteo, the ad-tech firm founded in Paris in 2005 and listed on Nasdaq, about 55% above its average share price before takeover reports in July. The deal still requires consultation of Criteo’s French works council (the elected employee representatives), Criteo’s move of its legal home to the US and a shareholder vote, with closing expected in mid-2027.",
+          "why": "AppLovin wants Criteo’s roughly 17,000 advertisers and its European network to launch its consumer advertising in the EU; Maddyness notes Criteo’s net revenue fell 17% in the third quarter.",
+          "figure": "$27.50",
+          "figureLabel": "Cash offer per Criteo share",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm",
+          "sources": [
+            {
+              "name": "AppLovin press release (SEC filing)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001751008/000119312526498548/d175026dex991.htm"
+            },
+            {
+              "name": "Maddyness",
+              "url": "https://www.maddyness.com/2026/12/16/lex-fleuron-de-la-french-tech-criteo-va-se-faire-racheter-pour-15-milliard-de-dollars/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · US · 16 December",
+          "title": "Vanta cuts 16% of staff, citing AI",
+          "text": "Vanta, a US startup that automates security compliance checks, is cutting 16% of its workforce, more than 315 people by TechCrunch’s estimate, a week after passing $400M in annual recurring revenue. Its CEO Christina Cacioppo says AI now does much of the work of building software, so Vanta needs smaller, more focused engineering teams.",
+          "why": "The cut comes from a company whose revenue is growing, not shrinking: according to The Next Web, Vanta took seven months to go from $300M to $400M in annual recurring revenue.",
+          "figure": "16%",
+          "figureLabel": "Share of Vanta’s staff being cut",
+          "url": "https://thenextweb.com/news/vanta-cuts-16-percent-staff-ai-engineering",
+          "sources": [
+            {
+              "name": "The Next Web (citing TechCrunch)",
+              "url": "https://thenextweb.com/news/vanta-cuts-16-percent-staff-ai-engineering"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · France · recent study",
+          "title": "Young French fear AI for junior jobs",
+          "text": "In a survey published on 10 December by Unédic (the body that runs unemployment insurance) with France Travail, carried out by Elabe in September, 78% of young people say AI threatens junior positions and 72% of under-26s say a first permanent contract (CDI) is hard to get. Only 53% of under-26s who have had a job say they found their first one easily, against 86% of over-65s.",
+          "why": "Young people are also slightly less likely to think AI will create new jobs: 51%, against 56% of people over 26.",
+          "figure": "78%",
+          "figureLabel": "Young people who say AI threatens junior jobs",
+          "url": "https://www.unedic.org/actualites/premier-emploi-le-sentiment-dun-parcours-de-plus-en-plus-difficile-mais-les-jeunes-prets-a-sadapter",
+          "sources": [
+            {
+              "name": "Unédic",
+              "url": "https://www.unedic.org/actualites/premier-emploi-le-sentiment-dun-parcours-de-plus-en-plus-difficile-mais-les-jeunes-prets-a-sadapter"
+            },
+            {
+              "name": "France Travail",
+              "url": "https://www.francetravail.org/accueil/communiques/2026/premier-emploi-le-sentiment-d-un-parcours-de-plus-en-plus-difficile-mais-les-jeunes-prets-a-s-adapter.html?type=article"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "articles": [
+        {
+          "label": "AI tools · Global · 14 December",
+          "title": "ChatGPT’s Skydive takes control of your computer",
+          "text": "Skydive lets ChatGPT see your screen and click, type and move between apps while you give instructions by voice or text; you take back control by moving the mouse. It launched on Mac on 14 December and reached Windows on 18 December, for Pro subscribers outside the EEA (the EU plus Iceland, Liechtenstein and Norway), the UK and Switzerland, and for Business Premium users worldwide.",
+          "why": "On a benchmark of computer tasks, OpenAI reports about 2 minutes per task instead of 11 with its previous computer-use feature; Skydive pauses for a few seconds before actions such as sending a message or permanently deleting files.",
+          "figure": "17×",
+          "figureLabel": "Faster reactions than ChatGPT’s previous computer use (Default tier)",
+          "url": "https://openai.com/index/meet-skydive/",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/meet-skydive/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · France · 17 December",
+          "title": "Mistral releases two open-weight models",
+          "text": "Mistral 5 Flash and Mistral 5 Nano, released in preview and developed with Nvidia, are open-weight models (their parameters can be downloaded and run on your own servers), free to use except for some high-revenue uses. Through Mistral’s API and OpenRouter, Flash costs $0.21 per million input tokens and $0.60 per million output tokens, and Nano half that; paying Mistral Vibe users get both.",
+          "why": "Both use a mixture-of-experts design that activates only part of the model for each token (24B of Flash’s 422B parameters), and Nano can run on a single Nvidia GPU; Mistral reports that Flash solved 77% of its internal coding tasks, against 60% for Mistral Large 4.",
+          "figure": "$0.21",
+          "figureLabel": "Flash API price per million input tokens",
+          "url": "https://mistral.ai/fr/news/mistral-5/",
+          "sources": [
+            {
+              "name": "Mistral AI",
+              "url": "https://mistral.ai/fr/news/mistral-5/"
+            },
+            {
+              "name": "Maddyness",
+              "url": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 17 December",
+          "title": "Lovable now builds native mobile apps",
+          "text": "In beta, Lovable can now build native iPhone and Android apps, in a new or existing project, test them in cloud simulators or on your own phone, and publish them to the App Store and Google Play. Until 31 December, up to 20 free credits cover the message that adds a mobile app to a project, once per account, on every plan except Enterprise.",
+          "why": "A native app is installed from the App Store or Google Play rather than opened in a browser; with this beta, one Lovable project can target the web, iPhone and Android from the same chat.",
+          "figure": "20",
+          "figureLabel": "Free credits for adding a mobile app, until 31 December",
+          "url": "https://docs.lovable.dev/changelog",
+          "sources": [
+            {
+              "name": "Lovable changelog",
+              "url": "https://docs.lovable.dev/changelog"
+            }
+          ]
+        }
+      ],
+      "note": "No price changes this week for the other main vibe-coding tools (Bolt, Cursor, Replit, v0). Replit added a Code Reviewer for Enterprise workspaces that comments on GitHub pull requests and GitLab merge requests, without ever approving or merging them."
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global · 17 December",
+          "title": "Node.js fixes a critical JSON.parse flaw",
+          "text": "In Node.js 26 (the software that runs JavaScript on servers) up to version 26.15.0, malformed, deeply nested JSON sent by a remote attacker, with no login needed, could crash an app; the Node.js team also showed it could run its own code under specific conditions. Version 26.15.1, released on 17 December, fixes it; Node.js 24 and 22 are not affected.",
+          "why": "Many apps read JSON sent by users, so any Node.js 26 app doing so stays exposed until it is updated, and catching the parsing error in the code does not prevent the attack.",
+          "figure": "26.15.1",
+          "figureLabel": "Fixed version of Node.js 26",
+          "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+          "sources": [
+            {
+              "name": "Node.js security advisory",
+              "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 14 December",
+          "title": "npm to end publishing with 2FA-bypass tokens",
+          "text": "npm, the registry where JavaScript packages are published, plans to automatically expire on 28 February 2027 the access tokens that let a package be published directly without two-factor authentication (2FA). Publishing directly with 2FA stays possible; automated pipelines must move to trusted publishing, or to staged publishing, where a maintainer approves each release with 2FA.",
+          "why": "Anyone holding such a token can publish a new version of a package that others install; after the change, a token alone will no longer be enough to publish directly.",
+          "figure": "28 Feb",
+          "figureLabel": "Target date for expiring the tokens",
+          "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 15 December",
+          "title": "Copilot code review gets Adaptive and Max modes",
+          "text": "GitHub’s Copilot code review, which comments on pull requests, can now choose its own effort level (Adaptive) or run several passes with models from different providers and merge the findings (Max), with optional scans of new code for leaked secrets, vulnerable packages and licences. GitHub estimates an average AI credit cost of about $0.25 for a Lite review, $1.50 for Balanced and $10 for Max.",
+          "why": "On 14 January, the default effort switches from Balanced to Adaptive, which can choose Max, so teams with automatic reviews may use more credits unless they set Balanced explicitly; automatic Adaptive reviews are 30% off until 31 December.",
+          "figure": "$10",
+          "figureLabel": "Estimated average credit cost of a Max review",
+          "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+          "sources": [
+            {
+              "name": "GitHub Changelog",
+              "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris · Île-de-France · 15 December",
+          "title": "Mistral borrows €229M for Les Ulis computing",
+          "text": "Mistral AI borrowed €229M from six banks, including BNP Paribas, Crédit Agricole CIB and Bpifrance, to add computing capacity at its site in Les Ulis, in Essonne, south of Paris. The French state covers part of the lenders’ risk through Bpifrance Assurance Export’s strategic projects guarantee, which Mistral says is the first such backing for AI compute.",
+          "why": "A loan lets the company pay for equipment without selling new shares; Maddyness reports the guarantee covers €114.5M of the loan and that the 10 MW site is run with the US company Digital Realty.",
+          "figure": "€229M",
+          "figureLabel": "Bank loan for computing capacity",
+          "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing"
+            },
+            {
+              "name": "Le Monde Informatique",
+              "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis"
+            },
+            {
+              "name": "Maddyness",
+              "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · EU · 17 December",
+          "title": "EU fines TikTok €1.91B over addictive design",
+          "text": "The European Commission found that TikTok breached the Digital Services Act (the EU law on online platforms) by neglecting the harm of its addictive design, such as infinite scroll, autoplay and personalised feeds, especially for minors and vulnerable adults. TikTok must adapt its design and set usage limits; The Next Web reports it has until the end of May 2027 to submit a compliance plan, and TikTok says it will appeal.",
+          "why": "The Next Web calls it the largest fine under the Digital Services Act so far; the law caps fines at 6% of a company’s global annual turnover.",
+          "figure": "€1.91B",
+          "figureLabel": "Digital Services Act fine on TikTok",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+          "sources": [
+            {
+              "name": "European Commission",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "24 Dec.",
+      "title": "Mistral hackathon: applications close",
+      "url": "https://luma.com/mistral-jqs5",
+      "text": "For M1/M2 students and young graduates; the hackathon takes place in Paris on 16 January."
+    },
+    {
+      "date": "31 Dec.",
+      "title": "Copilot code review discount ends",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "text": "30% off automatic reviews at Adaptive effort ends at 23:59 Pacific time."
+    },
+    {
+      "date": "6–9 Jan.",
+      "title": "CES 2027, Las Vegas",
+      "url": "https://www.ces.tech/",
+      "text": "The annual consumer technology show, a showcase for new devices."
+    },
+    {
+      "date": "14 Jan.",
+      "title": "Copilot code review default changes",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "text": "Default effort moves from Balanced to Adaptive, which can choose Max."
+    },
+    {
+      "date": "16 Jan.",
+      "title": "Applied AI Hackathon by Mistral, Paris",
+      "url": "https://luma.com/mistral-jqs5",
+      "text": "For students looking for an entry-level internship; the venue is sent to accepted participants."
+    },
+    {
+      "date": "20 Jan.",
+      "title": "Vercel 2FA deadline",
+      "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "text": "Every account needs an authenticator app to keep using the dashboard, CLI and API."
+    }
+  ],
+  "concept": {
+    "name": "JSON",
+    "whatItIs": "JSON (JavaScript Object Notation) is a plain-text format for structured data: labelled values between curly braces, and lists between square brackets. Most web APIs send and receive their data in JSON, whatever language the app is written in.",
+    "thinkOfIt": "A standard form with labelled boxes: any app knows where to find “name” or “price” on it, as long as the form is filled in correctly.",
+    "seenThisWeek": "Node.js fixed a critical flaw in JSON.parse(), the function that turns JSON text received by an app into data it can use: malformed, deeply nested JSON could crash a Node.js 26 app.",
+    "inPractice": "When a vibe-coded app calls an API or reads rows from a database such as Supabase, the answer usually arrives as JSON; settings files such as package.json use the same format, and a single missing comma or quote makes the whole file unreadable."
+  },
+  "number": {
+    "value": "366%",
+    "text": "Growth in Micron’s quarterly revenue in one year, to a record $63.6B in its fiscal first quarter.",
+    "label": "Micron · 17 December",
+    "source": {
+      "name": "Micron prepared remarks",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+    }
+  },
+  "terms": [
+    {
+      "term": "Mixture of experts",
+      "definition": "An AI model design split into many specialised parts, of which only a few are used for each token, so the model runs faster and cheaper than its full size suggests."
+    },
+    {
+      "term": "Two-factor authentication (2FA)",
+      "definition": "Logging in with two proofs, usually a password plus a code from an authenticator app, so a stolen password alone is not enough."
+    },
+    {
+      "term": "Sandbox",
+      "definition": "An isolated environment where code, or an AI agent, can run and be tested without touching your real computer, servers or data."
+    },
+    {
+      "term": "Denial of service",
+      "definition": "An attack that makes an app or website crash or stop responding, so real users can no longer use it."
+    },
+    {
+      "term": "Annual recurring revenue (ARR)",
+      "definition": "The yearly value of a company’s subscriptions, often used by software startups to show their size and growth."
+    },
+    {
+      "term": "Computer use",
+      "definition": "An AI feature that looks at a screen and controls the mouse and keyboard to carry out tasks in apps, like a person would."
+    }
+  ]
+}
