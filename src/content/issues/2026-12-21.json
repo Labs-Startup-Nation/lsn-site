@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-21",
+  "week": 52,
+  "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, global M&A rises 16% to $5.1 trillion, about 10,000 malicious agent skills found",
+  "oneLine": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, global M&A rose 16% to $5.1 trillion in 2026, about 10,000 malicious coding-agent skills were found, and STATION F startups raised a record €3 billion.",
+  "period": "News from 21 to 27 December 2026 · updated 28 December 2026",
+  "topStories": [
+    {
+      "label": "AI tools",
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6.",
+      "text": "On 21 December, Sonnet 5.6 became the default model for free Claude users; API prices are $4 / $20 per million tokens for Opus 5.6 and $2 / $10 for Sonnet 5.6.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "label": "Market",
+      "title": "Global M&A rises 16% to $5.1 trillion.",
+      "text": "Reuters, citing LSEG data to 21 December, reports that tech deals rose 31% to $1.09 trillion, led by SpaceX’s $250 billion purchase of xAI.",
+      "url": "https://live.euronext.com/en/financial-news/analysis-megadeals-drive-global-ma-surge-2027-bankers-say"
+    },
+    {
+      "label": "Dev tools",
+      "title": "About 10,000 malicious agent skills found.",
+      "text": "JFrog found fake skills for coding agents on skills.sh and GitHub that installed a password-stealing program on Windows; most were removed by 22 December.",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "market",
+      "title": "Market & money",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Market · Global · 22 December",
+          "title": "Global M&A rises 16% to $5.1 trillion",
+          "text": "Reuters, citing LSEG data up to 21 December, reports that the value of mergers and acquisitions (M&A: companies buying or merging with others) rose 16% in 2026 to $5.1 trillion. High-tech deals rose 31% to $1.09 trillion and software deals 48% to $562 billion.",
+          "why": "Two of the year’s largest deals involved AI companies: SpaceX’s $250 billion purchase of xAI, the largest M&A deal on record according to Reuters, and its $60 billion purchase of Cursor, the AI code editor.",
+          "figure": "$5.1T",
+          "figureLabel": "Global M&A value in 2026 (LSEG)",
+          "url": "https://live.euronext.com/en/financial-news/analysis-megadeals-drive-global-ma-surge-2027-bankers-say",
+          "sources": [
+            {
+              "name": "Reuters (via Euronext)",
+              "url": "https://live.euronext.com/en/financial-news/analysis-megadeals-drive-global-ma-surge-2027-bankers-say"
+            }
+          ]
+        },
+        {
+          "label": "Market · US · 21 December",
+          "title": "Congress passes new AI chip export curbs",
+          "text": "The House approved a package limiting China’s access to advanced AI chips and chipmaking equipment by 331 votes to 0, a day after a unanimous Senate vote, Bloomberg reports. Export controls are rules on what may be sold to which countries; the bill now goes to President Trump.",
+          "why": "Bloomberg says it would further limit the foothold in China of Nvidia, the leading AI chip maker, and ASML, the Dutch maker of chipmaking machines; AP links the vote to hearings on Nvidia technology reaching China.",
+          "figure": "331–0",
+          "figureLabel": "House vote on 21 December",
+          "url": "https://news.bgov.com/artificial-intelligence/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.bgov.com/artificial-intelligence/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal"
+            },
+            {
+              "name": "AP (via Chattanooga Times Free Press)",
+              "url": "https://www.timesfreepress.com/news/2026/dec/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+            }
+          ]
+        },
+        {
+          "label": "Market · France · 21 December",
+          "title": "STATION F startups raise a record €3 billion",
+          "text": "Startups at STATION F, the Paris startup campus, raised €3 billion in 2026, double 2025 and a record for the campus, in 99 rounds against 143 the year before. The campus counts four new unicorns (startups valued at $1 billion or more): Profound, Pasqal, Multiverse Computing and Genesis.",
+          "why": "Money went into fewer, larger rounds, with an average round 88% bigger than in 2025; STATION F also lists Nvidia’s $13 billion purchase of Hugging Face among its 17 acquisitions of the year.",
+          "figure": "€3B",
+          "figureLabel": "Raised by STATION F startups in 2026",
+          "url": "https://stationf.co/news/station-f-2026",
+          "sources": [
+            {
+              "name": "STATION F",
+              "url": "https://stationf.co/news/station-f-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs & careers",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Jobs · UK · 22 December",
+          "title": "Endava targets at least 1,300 net job cuts",
+          "text": "The London-based IT services company told US regulators that from 31 March to 30 November 2026 it cut about 2,300 staff and hired about 1,500 people with AI-related skills, a net reduction of about 800. It aims for a net reduction of at least 1,300 by the end of its 2027 fiscal year, as part of its “AI-native strategy”.",
+          "why": "The company is changing profiles as well as cutting: for about every three people who left, two people with AI-related skills were hired.",
+          "figure": "1,300",
+          "figureLabel": "Minimum net job reduction targeted",
+          "url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526506141/d67726d6k.htm",
+          "sources": [
+            {
+              "name": "Endava filing (SEC)",
+              "url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526506141/d67726d6k.htm"
+            }
+          ]
+        },
+        {
+          "label": "Jobs · US · recent study",
+          "title": "US computing enrollment falls from its peak",
+          "text": "Anthropic’s Economic Index report of 15 December says US four-year college enrollment in computing majors fell by just under 20% from its 2024 peak, after rising 54% from 2017 to 2024 (National Student Clearinghouse data). It also cites research showing junior employment has fallen disproportionately in AI-exposed US jobs, while warning that the cause is hard to pin on AI alone.",
+          "why": "Graduates aged 22 to 24 are only about 2% of the US labour force, so the report notes that a sharp drop in their outcomes would barely show in the overall unemployment rate, now 4.0%.",
+          "figure": "~20%",
+          "figureLabel": "Drop in computing enrollment since 2024",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "sources": [
+            {
+              "name": "Anthropic Economic Index",
+              "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-tools",
+      "title": "AI & tools to try",
+      "accent": "sky",
+      "articles": [
+        {
+          "label": "AI tools · Global · 21 December",
+          "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+          "text": "Both models are on all paid Claude plans, and Sonnet 5.6 becomes the default model for free users; through the API, Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 $2 and $10. A fast mode of Opus 5.6, up to 2.5 times quicker at $8 and $40, starts on Google Cloud.",
+          "why": "On Anthropic’s tests, Opus 5.6 scores 57.6% on FrontierCode 2.0, an agentic coding test, against 52.1% for Sonnet 5.6, which costs half as much per token; some requests in fields such as cybersecurity and biology are redirected to the previous models.",
+          "figure": "$4 / $20",
+          "figureLabel": "Opus 5.6 API price per million tokens, in / out",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "sources": [
+            {
+              "name": "Anthropic (announcement)",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            }
+          ]
+        },
+        {
+          "label": "AI tools · Global · 21 December",
+          "title": "OpenAI keeps two new models for partners",
+          "text": "Through a new programme called Voyager, OpenAI gives selected companies and research groups, including AMD, Shopify and Epic Games, access to GPT-Ada, an unreleased model, in Codex and the API. The same day it launched GPT-6.2 Cyber, a model for finding and fixing security flaws, for select customers of its Daybreak Red security programme.",
+          "why": "OpenAI says many Voyager capabilities will eventually reach its widely available models, without giving a date; TechCrunch reports that some users negotiate prices case by case.",
+          "figure": "82.7%",
+          "figureLabel": "GPT-6.2 Cyber on an exploit test, per OpenAI",
+          "url": "https://openai.com/index/voyager/",
+          "sources": [
+            {
+              "name": "OpenAI (Voyager)",
+              "url": "https://openai.com/index/voyager/"
+            },
+            {
+              "name": "OpenAI (GPT-6.2 Cyber)",
+              "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+            }
+          ]
+        }
+      ],
+      "note": "No changes this week in the public changelogs of the main vibe-coding tools (Lovable, Bolt, Replit, Cursor, v0). Replit’s latest update, on 18 December, added an automatic code reviewer for pull requests on its Enterprise plan."
+    },
+    {
+      "id": "dev-tools",
+      "title": "Dev tools & stack",
+      "accent": "ember",
+      "articles": [
+        {
+          "label": "Dev tools · Global · 21–24 December",
+          "title": "About 10,000 malicious agent skills found",
+          "text": "Security firm JFrog found about 10,000 fake “skills” (instruction files that coding agents read and follow) on the skills.sh directory and in 488 GitHub repositories, using popular names and inflated install counts to reach its Hot and Trending lists. On Windows, installing one dropped an infostealer that targets browser passwords, cookies and crypto-wallet data.",
+          "why": "A skill can tell an agent to run commands on your computer, so installing one works like installing software; the entries hosted on surge.sh were removed from skills.sh by 22 December and GitHub removed the reported repositories.",
+          "figure": "10,000",
+          "figureLabel": "Malicious skills counted by JFrog (about)",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "sources": [
+            {
+              "name": "JFrog Security Research",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 21 December",
+          "title": "Git 2.98 speeds up large projects",
+          "text": "Git, the tool developers use to track every change to their code, released version 2.98 with 707 commits from 161 contributors, including a faster way to check incoming data when code is pushed or fetched. The jump from version 2.56 to 2.98 signals that Git 3.0 is near; it will use SHA-256 (a stronger fingerprinting method) by default and need the Rust language to build.",
+          "why": "On GitHub’s servers, the new check cut the computing power used by these checks by 68% to 98% on eleven very large repositories; the default setting does not change, so projects must switch it on.",
+          "figure": "68–98%",
+          "figureLabel": "Less CPU for checks on GitHub’s largest repos",
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+          "sources": [
+            {
+              "name": "GitHub Blog",
+              "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+            }
+          ]
+        },
+        {
+          "label": "Dev tools · Global · 21 December",
+          "title": "Google’s Antigravity coding agents come to phones",
+          "text": "Antigravity, Google’s environment for AI coding agents, now has Android and iOS apps to start agents that run on Google’s servers, follow their progress, answer their questions and approve or refuse the commands they want to run. The app can also control the desktop app or command-line tool through an encrypted connection.",
+          "why": "Developers can supervise long agent tasks away from their computer, but the app is not available in the European Economic Area (including France), the UK or Switzerland, where Antigravity stays on desktop, web, IDE and CLI.",
+          "figure": "21 Dec",
+          "figureLabel": "Launch on Android and iOS",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "sources": [
+            {
+              "name": "Google Antigravity blog",
+              "url": "https://antigravity.google/blog/antigravity-mobile/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris & Île-de-France",
+      "accent": "salmon",
+      "articles": [
+        {
+          "label": "Paris · Mistral AI · 22 December",
+          "title": "Mistral starts a science research team",
+          "text": "Mistral AI, the Paris-based AI company, launched Mistral Discovery, a team of about a dozen scientists working with partners such as CNRS, Inria, CERN, ASML and Samsung, whose members already teach at École Polytechnique and ENS. It plans to publish its methods, datasets and reasoning traces, and to build an open mathematical dataset with CNRS and Inria.",
+          "why": "The team plans to grow significantly in 2027 and is recruiting experts in chemistry, physics, mathematics and biology, AI researchers and research interns.",
+          "figure": "~12",
+          "figureLabel": "Scientists in the team so far",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "sources": [
+            {
+              "name": "Mistral AI",
+              "url": "https://mistral.ai/news/mistral-discovery/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Rules & society",
+      "accent": "tangerine",
+      "articles": [
+        {
+          "label": "Rules · EU · 24 December",
+          "title": "EU digital ID wallets were due on 24 December",
+          "text": "Under the eIDAS 2 regulation, each EU country must provide at least one European Digital Identity Wallet within 24 months of the entry into force of its technical rules, which took effect on 24 December 2024. Issuing and using the wallet must be free for individuals, and using it is voluntary.",
+          "why": "Le Monde Informatique reports that the deadline does not mean immediate access for everyone: France’s digital agency (DINUM) expects the French wallet during 2027.",
+          "figure": "24 Dec",
+          "figureLabel": "Deadline for each country’s first wallet",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183",
+          "sources": [
+            {
+              "name": "EUR-Lex (Regulation 2024/1183)",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401183"
+            },
+            {
+              "name": "EUR-Lex (Implementing Regulation 2024/2977)",
+              "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2977/oj/eng"
+            },
+            {
+              "name": "Le Monde Informatique",
+              "url": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "agenda": [
+    {
+      "date": "6–9 Jan.",
+      "title": "CES 2027, Las Vegas",
+      "url": "https://www.ces.tech/",
+      "text": "Large consumer-tech show where new devices and AI products are presented."
+    },
+    {
+      "date": "7–8 Jan.",
+      "title": "Hackathon Space Data, Sorbonne (Jussieu)",
+      "url": "https://academiespatiale.fr/index.php/2026/11/19/inscriptions-hackathon-space-data-janvier-2027/",
+      "text": "Free 24-hour hackathon, also in Guyancourt, Créteil and Bordeaux, for students from L3 to young professionals."
+    },
+    {
+      "date": "9 Jan.",
+      "title": "CentraleSupélec hackathon, Gif-sur-Yvette",
+      "url": "https://luma.com/58kx85iy",
+      "text": "Free, 200 places, teams of four; the final is on 16 January in Paris."
+    },
+    {
+      "date": "12–13 Jan.",
+      "title": "AI x Finance hackathon, Sciences Po",
+      "url": "https://www.sciencespo.fr/fr/evenements/ai-x-finance-sciences-po-paris-hackathon/",
+      "text": "About 150 students from Sciences Po, HEC, ESCP and other schools."
+    },
+    {
+      "date": "16 Jan.",
+      "title": "Mistral Applied AI Hackathon, Paris",
+      "url": "https://luma.com/mistral-jqs5",
+      "text": "Applications closed on 24 December; about 50 students selected, standouts invited to internship interviews."
+    }
+  ],
+  "concept": {
+    "name": "Version control",
+    "whatItIs": "A system that records every saved change to a project’s files, so a team can work on the same code, compare versions and go back to an earlier one. Git is the most widely used version-control tool; GitHub hosts Git projects online.",
+    "thinkOfIt": "The version history of a shared document, but for a whole folder of code, with the option to work on a separate copy (a branch) and merge it back later.",
+    "seenThisWeek": "Git 2.98, released on 21 December, speeds up checks when large projects send or receive changes; GitHub says its version jump prepares Git 3.0.",
+    "inPractice": "When a vibe-coding tool or code editor is connected to GitHub, each saved change becomes a commit; a push sends commits to GitHub, a pull fetches teammates’ commits, and hosts such as Vercel can redeploy the app when new commits arrive."
+  },
+  "number": {
+    "value": "25%",
+    "label": "Anthropic · 15 December",
+    "text": "Share of US firms that report using AI for work, up from 17% a year earlier, according to Census Bureau estimates cited by Anthropic. 46% in the information sector.",
+    "source": {
+      "name": "Anthropic Economic Index (Census Bureau data)",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    }
+  },
+  "terms": [
+    {
+      "term": "Agent skill",
+      "definition": "A file of instructions, usually in Markdown, that a coding agent reads to learn a task. Installing one means the agent follows what it says, including commands it tells it to run."
+    },
+    {
+      "term": "Supply-chain attack",
+      "definition": "An attack that hides malicious code in something developers install, such as a package, plugin or skill, so it reaches many projects at once."
+    },
+    {
+      "term": "Infostealer",
+      "definition": "Malware that collects saved passwords, browser cookies and other sensitive data from a computer and sends them to an attacker."
+    },
+    {
+      "term": "Export controls",
+      "definition": "Government rules that limit which products or technologies may be sold to certain countries. For AI, they mainly cover advanced chips and chipmaking machines."
+    },
+    {
+      "term": "Unicorn",
+      "definition": "A privately held startup valued at $1 billion or more."
+    },
+    {
+      "term": "M&A",
+      "definition": "Mergers and acquisitions: companies buying or combining with other companies. Deal value is the total price paid."
+    }
+  ]
+}
